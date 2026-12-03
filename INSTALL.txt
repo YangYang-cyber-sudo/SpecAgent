@@ -1,0 +1,11 @@
+SpecAgent GitHub asset update
+
+1. Extract this ZIP into the root of the local SpecAgent repository.
+2. Allow the README.md and assets files to be replaced.
+3. Check `git status --short`.
+4. Review the changes before committing.
+
+The interface SVG references the extracted image files in:
+assets/SpecAgent_UI_Interface_Figure11_vector_assets/
+
+Do not upload the original base64-embedded SVG alongside the cleaned version.
