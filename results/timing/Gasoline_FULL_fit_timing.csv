@@ -1,0 +1,10 @@
+﻿Fold,LLM_calls,LLM_seconds,Fit_seconds,Wall_seconds
+seed42_outer0,7,134.452,不存在,391.0
+seed42_outer1,5,114.765,不存在,348.0
+seed42_outer2,3,73.765,不存在,365.0
+seed43_outer0,2,40.625,不存在,22.0
+seed43_outer1,2,52.375,不存在,34.0
+seed43_outer2,2,46.391,不存在,32.0
+seed44_outer0,2,67.672,不存在,50.0
+seed44_outer1,2,60.672,不存在,37.0
+seed44_outer2,2,54.14,不存在,36.0

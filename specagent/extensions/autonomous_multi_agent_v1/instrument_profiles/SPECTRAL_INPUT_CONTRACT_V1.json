@@ -1,0 +1,10 @@
+{
+  "schema": "SPECTRAL_INPUT_CONTRACT_V1",
+  "instrument_model": "M5",
+  "wavelength_nm": {"start": 1100, "end": 2498, "step": 2, "channels": 700},
+  "channel_order": "EXACT_NO_INTERPOLATION",
+  "required": ["finite_values", "independently_reviewed_instrument_and_representation", "reviewed_acquisition_and_export_compatibility", "ood_pass"],
+  "sample_hash_role": ["integrity", "identity", "duplicate_detection"],
+  "model_training_representation": "UNKNOWN",
+  "model_prediction_authority_for_new_spectra": "BLOCKED_TRAINING_INPUT_CONTRACT_NOT_VERIFIED"
+}

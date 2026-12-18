@@ -1,0 +1,12 @@
+Dataset_key,Category,Method,Task,N_folds,N_success,Fail_folds,Wall_seconds_sum,Wall_seconds_mean,N_test_total,RMSE,Accuracy
+gasoline_octane,Agent,GeneralAgent (DeepSeek_Flash),regression,9,9,0,2004.7241869978607,222.74713188865118,144,0.28987536185204255,
+corn_m5_moisture,Agent,GeneralAgent (DeepSeek_Flash),regression,15,15,0,3618.628655202687,241.2419103468458,240,0.007169334705504978,
+corn_mp5_protein,Agent,GeneralAgent (DeepSeek_Flash),regression,15,15,0,4060.363484695554,270.6908989797036,240,0.14844924788642375,
+corn_mp6_protein,Agent,GeneralAgent (DeepSeek_Flash),regression,15,15,0,4281.875224199146,285.4583482799431,240,0.1428801405031902,
+coffee_barley,Agent,GeneralAgent (DeepSeek_Flash),regression,1,1,0,525.86010029912,525.86010029912,41,1.1372279493326312,
+shootout_assay,Agent,GeneralAgent (DeepSeek_Flash),regression,1,1,0,363.6933781988919,363.6933781988919,460,4.598982151447232,
+olives_cultivar,Agent,GeneralAgent (DeepSeek_Flash),classification,1,1,0,125.06721559911966,125.06721559911966,46,,1.0
+tecator_fat,Agent,GeneralAgent (DeepSeek_Flash),regression,15,15,0,4444.53754670918,296.3025031139453,579,1.8969851845384567,
+tecator_water,Agent,GeneralAgent (DeepSeek_Flash),regression,15,15,0,5341.79915419966,356.1199436133107,579,1.6408218524520406,
+tecator_protein,Agent,GeneralAgent (DeepSeek_Flash),regression,15,15,0,5783.624230500311,385.5749487000207,579,0.6683559511155689,
+cordoba_grain,Agent,GeneralAgent (DeepSeek_Flash),classification,15,15,0,1493.4732672981918,99.56488448654612,1404,,0.999290780141844

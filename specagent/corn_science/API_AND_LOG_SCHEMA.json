@@ -1,0 +1,47 @@
+{
+  "schema": "CORN_MVP_API_AND_LOG_V1",
+  "authentication": "Reuse loopback Host/origin and in-memory X-App-Token. Never save bootstrap/token/credential responses.",
+  "endpoints": {
+    "POST /api/corn/datasets": {"required":["content_base64","mapping","development_only_confirmed"],"effect":"Validated intake only; no LLM or estimator call"},
+    "POST /api/corn/runs": {"required":["dataset_id","goal","science_mode","seed"],"effect":"Creates normal Store LIVE run with kind CORN_SCIENCE_V1; no execution"},
+    "GET /api/corn/literature": "Source-checked frozen local literature index",
+    "POST /api/runs/{id}/start": "Existing single-owned-worker path selects corn_worker for Corn kind; no separate queue",
+    "POST /api/runs/{id}/resume": "Existing resume admission; no resetting budget or unknown retry",
+    "POST /api/runs/{id}/cancel": "Cooperative known-boundary pause",
+    "GET /api/runs/{id}/view": "Existing route; Corn science detail with measured records, decisions and artifact links",
+    "GET /api/runs/{id}/stream": "Existing durable SSE with Last-Event-ID",
+    "GET /api/runs/{id}/artifact?path=": "Existing allowlisted run-owned evidence download"
+  },
+  "mapping": {
+    "required_declarations":["owner","instrument or instrument_column","axis_unit","axis_origin"],
+    "optional":["id","physical_id","entity_evidence","axis_evidence","targets","features","axis","delimiter","sheet","inner_binding"],
+    "axis_origin":["INSTRUMENT_NATIVE","DOCUMENTED_REFERENCE","UNKNOWN"],
+    "targets":["moisture","oil","protein","starch"],
+    "source_trust":"User/preparer declarations are recorded as declarations. Source CSV bytes, packets, four targets, native split and adapter identity are bound."
+  },
+  "decision_schema":"DECISION_SCHEMA.json",
+  "protocol_caps":{"candidate_evaluations":4,"inner_fit_attempts":12,"active_agent_llm_transport_requests":3,"final_refit":0},
+  "run_states":["CREATED","RUNNING","PAUSED","BLOCKED","COMPLETE"],
+  "receipt_states":["VALID","FAILED_NUMERICAL_NO_SCORE","FAILED_OR_UNKNOWN_NO_AUTO_RETRY"],
+  "record_identity":["run_id","request_id","request_sha256","receipt_id","candidate_id","target","ablation","split_sha256","source_identity"],
+  "artifacts": {
+    "science/requests/turn_XX/REQUEST.json":"Bound current-run evidence, exact options, budgets and schema",
+    "science/requests/turn_XX/HEADLESS/PROMPT.txt":"Actual full scientific prompt",
+    "science/requests/turn_XX/HEADLESS/RAW.json":"Native unmodified stdout JSON; no fabricated original for fixed rules",
+    "science/requests/turn_XX/HEADLESS/EXECUTION.json":"Exit, elapsed wall, declared model; supplier ID/tokens may be UNKNOWN",
+    "science/requests/turn_XX/DECISION_BINDING.json":"RAW SHA and parsed decision digest; cannot manually replace candidate",
+    "science/requests/turn_XX/TOOL_ADMISSION.json":"An admitted experiment is not necessarily completed",
+    "science/requests/turn_XX/RESULT.json":"Python-only feedback; result digest; no LLM-supplied metrics",
+    "science/evaluations/{receipt_id}/STARTED.json":"Persistent attempt reservation; unknown completion cannot retrain",
+    "science/evaluations/{receipt_id}/inner_predictions.json":"Actual train-region OOF only, sample_id/physical_id/fold/y_true/y_pred",
+    "science/evaluations/{receipt_id}/inner_fold_results.json":"Exact members, train-only mask values, frozen fitted-state metadata",
+    "science/evaluations/{receipt_id}/receipt.json":"Native candidate identity plus target/mask/context receipt identity and measured pooled metrics",
+    "science/pairs/{request_id}.json":"Paired real receipt identities, exploratory effect and content digest; evaluated control/treatment remain independently retrievable",
+    "science/fit_ledger.jsonl":"Original Budget.fit/before_model events; phase always INNER",
+    "events.sqlite":"Original durable Web event source; WORKER_STARTED/RETURNED costs",
+    "REPORT.json / REPORT.md / REPORT.html":"Real report; absence of measurement remains absence, not zero"
+  },
+  "human_annotation_columns":["run_id","request_id","field","claim_id","claim_text","supported","unsupported","reviewer"],
+  "human_annotation_rules":"field is hypothesis/rationale/expected_effect/falsification/review.reason; claim_text must occur exactly in original DECISION; reviewer defines atomic claims; labels TRUE/FALSE/UNKNOWN. Unknown excluded from reviewed denominator and never scored zero. Blind method identity before adjudication. Coverage of all claims requires separate verification.",
+  "not_implemented_or_not_verified":["Arbitrary live web literature search","Chemical identity or concentration from unlabeled spectra","Calibration-transfer DS/PDS","Final deployment of a new component model","Independent chemical/generalization benefit","Real Corn/Headless server acceptance in Codex"]
+}

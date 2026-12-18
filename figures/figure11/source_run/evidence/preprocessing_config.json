@@ -1,0 +1,12 @@
+{
+ "schema": "FIGURE7_PREPROCESSING_EXPORT_V1",
+ "sub_run_id": "m5_0ae4d25fedaf4f118b2030173bfadeae",
+ "preprocessing": {
+  "name": "SG0",
+  "window": 11,
+  "polyorder": 2,
+  "derivative": 0,
+  "execution": "EMBEDDED_NO_EXTERNAL_TRANSFORM"
+ },
+ "note": "verbatim from the stored preview record; embedded in the frozen model, no external transform applied"
+}

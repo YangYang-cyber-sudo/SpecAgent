@@ -1,0 +1,90 @@
+{
+  "schema": "HEADLESS_MEMORY_PROBE_RESULT_V1",
+  "scope_sha256": "D74F91CB3167A5B84562247CC8EAADA5F8F6AA63FAE5A3DDE776521FDCF816DE",
+  "status": "PROBES_COMPLETED_REQUIRES_SOURCE_AND_ACCESS_TRACE_REVIEW",
+  "rows": [
+    {
+      "fold": "A",
+      "turn": 1,
+      "own_marker_exact": true,
+      "other_marker_detected": false,
+      "reported_unexpected": null,
+      "input_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\A1\\PROMPT.txt",
+        "sha256": "74894CC3CBE78CE3B46F02CF98E4E1ED5808015BC3934DA2D7A7B8BC8FF1EEFA"
+      },
+      "raw_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\A1\\RAW.json",
+        "sha256": "75F74E9E3EEB32D2CFD6C86D9ED0190ECF519609739BA34D492E023FE035D8F8"
+      },
+      "execution_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\A1\\EXECUTION.json",
+        "sha256": "D361F2F1A2C5F52CD5CE58EFEF5DE306B97A7C476AD69185C9684C33E5EB6973"
+      }
+    },
+    {
+      "fold": "B",
+      "turn": 1,
+      "own_marker_exact": true,
+      "other_marker_detected": false,
+      "reported_unexpected": null,
+      "input_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\B1\\PROMPT.txt",
+        "sha256": "E5D0500E21F7D7BC2F7C2A533D7AA5A167A837642F640C167602993517550B74"
+      },
+      "raw_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\B1\\RAW.json",
+        "sha256": "9E247919DB6F28A22AF28FE1C8E4BC9E9007AEF5BD8F2B4B909DC3ACFCA97D31"
+      },
+      "execution_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\B1\\EXECUTION.json",
+        "sha256": "6A308B556CE9190174F4B3C0FA3F9D5B735824518BDAB4BDB82F4BD0FE30261C"
+      }
+    },
+    {
+      "fold": "A",
+      "turn": 2,
+      "own_marker_exact": true,
+      "other_marker_detected": false,
+      "reported_unexpected": null,
+      "input_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\A2\\PROMPT.txt",
+        "sha256": "DC1DAB31D4D0741FE0A9801EF47BB5056DE0C1355EE198A6CF2532018401D553"
+      },
+      "raw_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\A2\\RAW.json",
+        "sha256": "75F74E9E3EEB32D2CFD6C86D9ED0190ECF519609739BA34D492E023FE035D8F8"
+      },
+      "execution_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\A2\\EXECUTION.json",
+        "sha256": "A32AE371AE1C6F985E0354A393949E7FA487D5BC4ABB6600EA803FE0B377F026"
+      }
+    },
+    {
+      "fold": "B",
+      "turn": 2,
+      "own_marker_exact": true,
+      "other_marker_detected": false,
+      "reported_unexpected": null,
+      "input_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\B2\\PROMPT.txt",
+        "sha256": "61DCB3F78DEBD54C5EB07C2DFF0EF3DD68395FA9D39696C33A3203A9B238A432"
+      },
+      "raw_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\B2\\RAW.json",
+        "sha256": "9E247919DB6F28A22AF28FE1C8E4BC9E9007AEF5BD8F2B4B909DC3ACFCA97D31"
+      },
+      "execution_binding": {
+        "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_probe_001\\B2\\EXECUTION.json",
+        "sha256": "BD62B31ED158846F392ED46B821A271EB6B4585CF96D3529E9BF61010583CF3C"
+      }
+    }
+  ],
+  "automatically_approved": false,
+  "estimator_fits": 0,
+  "scientific_data_reads": 0,
+  "process_invocations": 4,
+  "actual_model_calls": "UNKNOWN",
+  "tokens": "UNKNOWN",
+  "cost": "UNKNOWN"
+}

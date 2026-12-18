@@ -1,0 +1,362 @@
+{
+  "run_id": "single_6d6335cd377a44e7a1eb7358e750cf7f",
+  "workflow": "SINGLE_AGENT",
+  "inference_status": "COMPLETE_RESEARCH_CANDIDATE",
+  "study_status": "NO_NEW_TRAINING",
+  "input": {
+    "channels": 700,
+    "missing": 0,
+    "nonfinite_or_nonnumeric": 0,
+    "axis_unit_declared": "nm",
+    "representation_declared": "UNKNOWN",
+    "physical_representation": "UNKNOWN_AS_STORED",
+    "input_sha256": "EE8980888151E276AC9B2F0ABAD606974FC8A3BEEF6C1289E35A44F13BF3BCC0",
+    "scope": "RESEARCH_ONLY_NOT_VALIDATED",
+    "status": "PASS_STRUCTURAL",
+    "sample_id": "CORN_P10",
+    "instrument": "M5",
+    "axis_start": 1100,
+    "axis_end": 2498,
+    "axis_step": 2,
+    "source_evidence": {
+      "sample_id": "CORN_P10",
+      "raw_row": 9,
+      "spectra_sha256": "80F863A26CFFE4B91F77BB7233E953338DFF99199AD33ED0878D9FF808BCB338",
+      "evidence": "FROZEN_CARGILL_M5_HISTORICAL_MANIFEST",
+      "scope": "RETROSPECTIVE_NOT_INDEPENDENT"
+    }
+  },
+  "validated_model_available": false,
+  "model_scope": "RESEARCH_CANDIDATE_NOT_DEPLOYMENT",
+  "model_sha256_expected": "FB1E0FDE970BBEFDC2A8C4AB4148F82E1864237C8387FEEBFC3162EC3859A411",
+  "prediction": 10.116029164375304,
+  "unit": "SOURCE_NATIVE_VALUE_UNIT_UNVERIFIED",
+  "basis": "UNKNOWN",
+  "independent_validation": false,
+  "deployment_approved": false,
+  "chemistry": {
+    "status": "MODEL_ASSOCIATION_ONLY",
+    "method": "PLSR_SCALED_FEATURE_LOCAL_COEFFICIENTS",
+    "intercept": 10.2304375,
+    "source_model_sha256": "FB1E0FDE970BBEFDC2A8C4AB4148F82E1864237C8387FEEBFC3162EC3859A411",
+    "causality": "NOT_ESTABLISHED",
+    "literature_reference": "10.1007/s12161-026-03170-0",
+    "chemical_assignment": "UNKNOWN"
+  },
+  "llm_status": "REAL_PROVIDER_CALLED",
+  "model_predict_called": true,
+  "new_fits": 0,
+  "code_sha256": "8B2CEE07CCFAE92371947320CCC1FF18F486FE6A0AF1755670537B73EC7AC071",
+  "python_version": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:36:49) [MSC v.1944 64 bit (AMD64)]",
+  "artifacts": {
+    "contribution.csv": "91E57CFD0DA30B26A8529DA6452A1BCC463AD1959A6ABED93B12C36B8E575122",
+    "contribution.pdf": "DA6E9DA9466D04A908782E479E09AB9F23AA73F24C532E7588145ABD617305EA",
+    "contribution.png": "63F9A23D74377CF1434443A7E204EC3F42249CF0D22DCE0EC6A4E3CFCD1D3AFA",
+    "contribution.svg": "8797E142345A8ED0BC4EEFDEA986C0917F8788F9ED69D5CB92351B861F971041",
+    "ORIGINAL_INPUT.csv": "EE8980888151E276AC9B2F0ABAD606974FC8A3BEEF6C1289E35A44F13BF3BCC0",
+    "REPORT.md": "3891C96BFDECD8759DF3067C51BBADB851CF9365DF6D68E41DC29572F7F370C1",
+    "spectrum.csv": "42C6914677368EA46A44B9BF54E4BC04935604B074D4F64064A2B3612587B447",
+    "spectrum.pdf": "6D33189CE496C9E9A2EF2FBC8494A8FEBA241285C678CFB659B9B73B0D3CAD6F",
+    "spectrum.png": "B018DB6904F46A80C258BE5F0AC502D4DCA206751774911109643583D5E54652",
+    "spectrum.svg": "CC61B1F1DE1BB514FCFF5F6BE257738EB2D733414FB015AF77526370D8DBE3FD",
+    "TRACE.jsonl": "9900879B4BF625EA3CFB356B019C09A05E51A3BEBEEFB74E8CCCA5ACD5ABC8E8"
+  },
+  "limitations": [
+    "Unknown physical representation and unit; no uncertainty calibration."
+  ],
+  "sample_scope": "RETROSPECTIVE_NOT_INDEPENDENT",
+  "model_runtime": "COMPATIBLE",
+  "model_sha256": "FB1E0FDE970BBEFDC2A8C4AB4148F82E1864237C8387FEEBFC3162EC3859A411",
+  "review": {
+    "accepted": true,
+    "issues": [],
+    "status": "RESEARCH_REVIEW_ONLY",
+    "limitations": "M5 source and representation may be user-declared and unverified. OOD is heuristic; no calibrated uncertainty or formal validation."
+  },
+  "preprocessing": {
+    "name": "SG0",
+    "window": 11,
+    "polyorder": 2,
+    "derivative": 0,
+    "execution": "EMBEDDED_NO_EXTERNAL_TRANSFORM"
+  },
+  "applicability": {
+    "status": "DEVELOPMENT_DISTRIBUTION_SCREEN_PASS",
+    "checks": [
+      {
+        "space": "raw",
+        "threshold": 0.02243764496209567,
+        "nearest": [
+          0.0024064914896884345
+        ],
+        "in_range": true
+      },
+      {
+        "space": "snv",
+        "threshold": 0.014671691763184717,
+        "nearest": [
+          0.003126694343293904
+        ],
+        "in_range": true
+      }
+    ],
+    "reference": "64_APPROVED_M5_DEVELOPMENT_TRAIN",
+    "source_sha256": "8BF934E80269A0A7576FDD96C69C44FBF4EBFC4D3F8638D2C9413B1FD8D42924",
+    "method": "MAX_LEAVE_ONE_OUT_NEAREST_RMS",
+    "limitations": "Heuristic, not a confidence interval or proof of applicability; independent validation required."
+  },
+  "trace": [
+    {
+      "provider_model": "deepseek-flash",
+      "provider_response_id": "0ac536ec-f470-40f7-a6d3-e939e410a044",
+      "provider_request_id": "NOT_RETURNED",
+      "client_request_id": "bc46aebf-4007-4c85-828a-c793477e49b0",
+      "usage": {
+        "prompt_tokens": 468,
+        "completion_tokens": 403,
+        "total_tokens": 871,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 355
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 212
+      },
+      "request_sha256": "DC4BA84430F14756709541EBF8B84231BB1034E84C18253941D85E962CDFBCCD",
+      "response_sha256": "6C2E29DA928FF4628171649CB9F28914B5C00E279823330DDA727CE60727FA9E",
+      "seconds": 3.5470000002533197,
+      "execution": "REAL_PROVIDER",
+      "type": "LLM_CALL",
+      "decision": {
+        "action": "candidate",
+        "reason": "Structural diagnosis passed, but model units/basis and physical representation remain unknown. Proceeding to candidate evaluation is the next required step before prediction and interpretation; no sample-specific chemical assignment is assumed."
+      }
+    },
+    {
+      "type": "TOOL_CALL",
+      "tool": "candidate",
+      "result": {
+        "target": "moisture",
+        "scope": "RESEARCH_CANDIDATE_NOT_DEPLOYMENT",
+        "runtime": "COMPATIBLE",
+        "preprocessing": "SG0 embedded in model",
+        "unit": "UNKNOWN",
+        "basis": "UNKNOWN",
+        "validated_deployment": false
+      }
+    },
+    {
+      "provider_model": "deepseek-flash",
+      "provider_response_id": "c1430c0d-4305-427a-83bd-4b5b97eca5d5",
+      "provider_request_id": "NOT_RETURNED",
+      "client_request_id": "988cd26a-9d7a-4afa-9e26-a92981de4ba1",
+      "usage": {
+        "prompt_tokens": 597,
+        "completion_tokens": 121,
+        "total_tokens": 718,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 78
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 213
+      },
+      "request_sha256": "BB9CBA8E348A1CB3E5334AF38BFFB474E1ACBC32E8562E0BC9DE346224E417D6",
+      "response_sha256": "D95752EEF78CEF1447F21F45C601BA0FDD6A3C1BEB5B145F5123FD3A2130E9B1",
+      "seconds": 1.375,
+      "execution": "REAL_PROVIDER",
+      "type": "LLM_CALL",
+      "decision": {
+        "action": "predict",
+        "reason": "Candidate runtime is compatible, but model units and basis remain unknown; proceed to prediction as a research-only output without claiming deployment validity or sample-specific chemical assignment."
+      }
+    },
+    {
+      "type": "TOOL_CALL",
+      "tool": "predict",
+      "result": {
+        "target": "moisture",
+        "status": "RESEARCH_CANDIDATE_PREDICTION",
+        "scope": "RESEARCH_CANDIDATE",
+        "unit": "SOURCE_NATIVE_VALUE_UNIT_UNVERIFIED",
+        "basis": "UNKNOWN",
+        "independent_validation": false,
+        "deployment_approved": false,
+        "model_predict_invoked": true,
+        "model_predict_called": true,
+        "preprocessing_execution": "MODEL_EMBEDDED_ONLY",
+        "output_range": "UNVERIFIED",
+        "confidence": "NOT_CALIBRATED",
+        "ood": {
+          "status": "DEVELOPMENT_DISTRIBUTION_SCREEN_PASS",
+          "checks": [
+            {
+              "space": "raw",
+              "threshold": 0.02243764496209567,
+              "nearest": [
+                0.0024064914896884345
+              ],
+              "in_range": true
+            },
+            {
+              "space": "snv",
+              "threshold": 0.014671691763184717,
+              "nearest": [
+                0.003126694343293904
+              ],
+              "in_range": true
+            }
+          ],
+          "reference": "64_APPROVED_M5_DEVELOPMENT_TRAIN",
+          "source_sha256": "8BF934E80269A0A7576FDD96C69C44FBF4EBFC4D3F8638D2C9413B1FD8D42924",
+          "method": "MAX_LEAVE_ONE_OUT_NEAREST_RMS",
+          "limitations": "Heuristic, not a confidence interval or proof of applicability; independent validation required."
+        },
+        "prediction": 10.116029164375304,
+        "model_sha256": "FB1E0FDE970BBEFDC2A8C4AB4148F82E1864237C8387FEEBFC3162EC3859A411",
+        "input_sha256": "EE8980888151E276AC9B2F0ABAD606974FC8A3BEEF6C1289E35A44F13BF3BCC0",
+        "spectrum_sha256": "80F863A26CFFE4B91F77BB7233E953338DFF99199AD33ED0878D9FF808BCB338",
+        "sample_id": "CORN_P10",
+        "source_evidence": {
+          "sample_id": "CORN_P10",
+          "raw_row": 9,
+          "spectra_sha256": "80F863A26CFFE4B91F77BB7233E953338DFF99199AD33ED0878D9FF808BCB338",
+          "evidence": "FROZEN_CARGILL_M5_HISTORICAL_MANIFEST",
+          "scope": "RETROSPECTIVE_NOT_INDEPENDENT"
+        },
+        "representation": "UNKNOWN_AS_STORED",
+        "compatibility": {
+          "status": "RESEARCH_ONLY_UNVERIFIED",
+          "instrument": "USER_DECLARED_M5",
+          "training_representation": "UNKNOWN",
+          "input_representation": "UNKNOWN_AS_STORED",
+          "warning": "Identical acquisition and export representation are not verified; not valid for formal quantitation."
+        },
+        "axis_unit": "nm",
+        "channels": 700,
+        "preprocessing": {
+          "name": "SG0",
+          "window": 11,
+          "polyorder": 2,
+          "derivative": 0,
+          "execution": "EMBEDDED_NO_EXTERNAL_TRANSFORM"
+        },
+        "output_screen": {
+          "status": "OUTPUT_RANGE_UNVERIFIED",
+          "reason": "NO_REVIEWED_TARGET_SPECIFIC_RANGE_METADATA",
+          "range_check": "NOT_PERFORMED",
+          "unit": "UNKNOWN",
+          "no_reference_labels_read": true
+        },
+        "elapsed_seconds": 1.125,
+        "critic_review": {
+          "accepted": true,
+          "issues": [],
+          "status": "RESEARCH_REVIEW_ONLY",
+          "limitations": "M5 source and representation may be user-declared and unverified. OOD is heuristic; no calibrated uncertainty or formal validation."
+        }
+      }
+    },
+    {
+      "provider_model": "deepseek-flash",
+      "provider_response_id": "f9525fb7-8ff9-4975-b2d6-3bfb362e46e9",
+      "provider_request_id": "NOT_RETURNED",
+      "client_request_id": "4c00557b-0bcb-48b4-8616-2e90ddd46dad",
+      "usage": {
+        "prompt_tokens": 1537,
+        "completion_tokens": 135,
+        "total_tokens": 1672,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 64
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 1025
+      },
+      "request_sha256": "B3A58B2A252F661C2DA46DC8171836D5BB823F6DCEA6ED61571B45911D063B53",
+      "response_sha256": "CD18AF712B0705568C9CD57CADB72E5C779B0100BC5437F2DF06004AE8540DD1",
+      "seconds": 2.75,
+      "execution": "REAL_PROVIDER",
+      "type": "LLM_CALL",
+      "decision": {
+        "action": "interpret",
+        "reason": "Research-candidate prediction was produced (10.116, source-native value with unverified unit and unknown basis) and OOD screen passed only heuristically. Interpretation must be framed as retrospective, non-validated, and not a formal quantitative result; no sample-specific chemical assignment is justified."
+      }
+    },
+    {
+      "type": "TOOL_CALL",
+      "tool": "interpret",
+      "result": {
+        "status": "MODEL_ASSOCIATION_ONLY",
+        "method": "PLSR_SCALED_FEATURE_LOCAL_COEFFICIENTS",
+        "intercept": 10.2304375,
+        "source_model_sha256": "FB1E0FDE970BBEFDC2A8C4AB4148F82E1864237C8387FEEBFC3162EC3859A411",
+        "causality": "NOT_ESTABLISHED",
+        "literature_reference": "10.1007/s12161-026-03170-0",
+        "chemical_assignment": "UNKNOWN"
+      }
+    },
+    {
+      "provider_model": "deepseek-flash",
+      "provider_response_id": "44988887-68a2-44ac-828b-42126229f3e2",
+      "provider_request_id": "NOT_RETURNED",
+      "client_request_id": "2dd4d6bc-92fa-4a59-809c-0ff8be00927a",
+      "usage": {
+        "prompt_tokens": 1755,
+        "completion_tokens": 160,
+        "total_tokens": 1915,
+        "prompt_tokens_details": {
+          "cached_tokens": 1536
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 69
+        },
+        "prompt_cache_hit_tokens": 1536,
+        "prompt_cache_miss_tokens": 219
+      },
+      "request_sha256": "BDF0FB0EFF3244D1687482F7AFDEE7076FA6253A19D37E0AF8A05AECA53A3E4F",
+      "response_sha256": "910691774FA764EA832549D6C90A1B66165A43D94380EC9DCC67B5CF8324F2B1",
+      "seconds": 2.3440000005066395,
+      "execution": "REAL_PROVIDER",
+      "type": "LLM_CALL",
+      "decision": {
+        "action": "finish",
+        "reason": "All required stages completed: structural diagnosis passed, research candidate selected, prediction produced, and interpretation limited to model association only. Report the moisture value 10.116 as an unverified source-native research output, not a deployment or formal quantitative result; units/basis remain unknown, representation and M5 source are not independently verified, OOD screening is heuristic, and chemical assignment is not established."
+      }
+    },
+    {
+      "type": "TOOL_CALL",
+      "tool": "diagnose",
+      "result": {
+        "channels": 700,
+        "missing": 0,
+        "nonfinite_or_nonnumeric": 0,
+        "axis_unit_declared": "nm",
+        "representation_declared": "UNKNOWN",
+        "physical_representation": "UNKNOWN_AS_STORED",
+        "input_sha256": "EE8980888151E276AC9B2F0ABAD606974FC8A3BEEF6C1289E35A44F13BF3BCC0",
+        "scope": "RESEARCH_ONLY_NOT_VALIDATED",
+        "status": "PASS_STRUCTURAL",
+        "sample_id": "CORN_P10",
+        "instrument": "M5",
+        "axis_start": 1100,
+        "axis_end": 2498,
+        "axis_step": 2,
+        "source_evidence": {
+          "sample_id": "CORN_P10",
+          "raw_row": 9,
+          "spectra_sha256": "80F863A26CFFE4B91F77BB7233E953338DFF99199AD33ED0878D9FF808BCB338",
+          "evidence": "FROZEN_CARGILL_M5_HISTORICAL_MANIFEST",
+          "scope": "RETROSPECTIVE_NOT_INDEPENDENT"
+        }
+      },
+      "auto_executed": true
+    }
+  ]
+}

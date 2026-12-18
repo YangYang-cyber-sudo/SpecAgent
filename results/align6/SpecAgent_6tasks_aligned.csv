@@ -1,0 +1,7 @@
+Category,Method,Dataset_key,Block,Dataset,Target,Task,N_cases,N_test_total,RMSE,MAE,R2,Accuracy,Macro_F1,Balanced_Accuracy
+Agent,SpecAgent (FULL_V2_DIVERSE),corn_m5_moisture,A,Corn M5,Moisture,regression,15,240,0.02099019990595305,0.01631744773860252,0.996916137025303,,,
+Agent,SpecAgent (FULL_V2_DIVERSE),corn_mp5_protein,A,Corn MP5,Protein,regression,15,240,0.15000046941027068,0.1165056923746214,0.9083524514423206,,,
+Agent,SpecAgent (FULL_V2_DIVERSE),corn_mp6_protein,A,Corn MP6,Protein,regression,15,240,0.14762226174579424,0.11608276906180084,0.911235496889863,,,
+Agent,SpecAgent (FULL_V2_DIVERSE),coffee_barley,A,Coffee-Barley Mixture,Barley content,regression,1,41,1.2245155781345285,0.967776524198606,0.9572523347561235,,,
+Agent,SpecAgent (FULL_V2_DIVERSE),olives_cultivar,B,Olives,Cultivar,classification,1,46,,,,1.0,1.0,1.0
+Agent,SpecAgent (FULL_V2_DIVERSE),cordoba_grain,B,Córdoba Grain,Cereal type,classification,25,3320,,,,0.9948795180722891,0.9951959504850598,0.9967149758454106

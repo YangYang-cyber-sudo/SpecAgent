@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "tests": 10,
+  "rows": [
+    {
+      "test": "test_01_rank_cap_uses_protocol_not_x_y_or_hardcoded_one (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_02_all_inner_predictions_identical_to_original_rank_one (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_03_final_available_rank_two_is_truncated_to_validated_one (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_04_production_inner_budget_and_refit_validation (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_05_validation_rows_and_targets_cannot_fit_projection (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_06_degenerate_rank_fails_before_estimator (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_07_legacy_inner_evidence_cannot_be_silently_relabelled (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_08_protocol_group_leakage_and_missing_ids_rejected (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_09_historical_train_summary_is_not_a_new_model_result (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "test_10_wrong_scope_prevents_real_validation_before_loader (__main__.Tests)",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "python": "3.9.23 | packaged by conda-forge | (main, Jun  4 2025, 17:49:16) [MSC v.1929 64 bit (AMD64)]",
+  "actual_artificial_estimator_invocations": 17,
+  "real_spectral_fits": 0,
+  "real_LLM_calls": 0,
+  "outer_holdout_reads": 0,
+  "real_training_side_validation": "NOT_RUN_TRAIN_PACKET_UNAVAILABLE_LOCALLY",
+  "server_Python310": "NOT_RUN",
+  "new_outer_performance": "NOT_RUN"
+}

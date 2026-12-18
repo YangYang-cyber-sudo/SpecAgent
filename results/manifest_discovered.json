@@ -1,0 +1,869 @@
+{
+  "generated_at": "2026-12-05T20:59:56+0800",
+  "repo_root": "C:\\Yang\\光谱",
+  "suite_dir": "C:\\Yang\\光谱\\specagent_unified_baselines_v3",
+  "environment": {
+    "python": "3.10.20",
+    "platform": "win32",
+    "numpy": "2.1.3",
+    "scipy": "1.14.1",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "torch": "2.7.1+cu118",
+    "yaml": "6.0.3",
+    "openpyxl": "3.1.5",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GeForce RTX 4090",
+    "cuda_version": "11.8"
+  },
+  "blocks": {
+    "A": {
+      "corn_m5_moisture": {
+        "key": "corn_m5_moisture",
+        "block": "A",
+        "dataset": "Corn M5",
+        "target": "Moisture",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+        "candidates": [
+          "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\SpecAgent\\runtime_tmp\\round3b_lumir_recovered\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\SpecAgent\\worktrees\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate_pkg\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\CORN_M5_DS01_HISTORICAL_RECOVERY.zip",
+          "C:\\Yang\\光谱\\CORN_M5_M5ONLY_5x3_V1_RESULTS.zip",
+          "C:\\Yang\\光谱\\CORN_M5_MODEL_QUALIFICATION.zip",
+          "C:\\Yang\\光谱\\CORN_M5_PLSR_SERVER_PREFLIGHT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_CONTRIB4_REPLAY_RESULT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_CRITIC_FIX_ROUND1_SUPPLEMENT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_EXTERNAL_AUDIT_V1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_FOUR_TARGET_V2_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_M5_INFERENCE_CHECK.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MODEL_CRITIC_FIX_ROUND1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MODEL_INTEGRATION_V1_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MP6_LITERATURE_REPRODUCTION_V1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MP6_RUN_PLAN.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MVP_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MVP_V11_ACCEPTANCE.zip"
+        ],
+        "errors": [
+          "split M5ONLY_5x3_frozen.json: SuiteError: Split file C:\\Yang\\光谱\\CORN_M5_M5ONLY_5x3_V1_FINAL_RUNNER\\protocol\\M5ONLY_5x3_frozen.json: no recognised train/test keys",
+          "split DS01_5x3_frozen.json: SuiteError: Split file C:\\Yang\\光谱\\CORN_M5_MOISTURE_PLSR_LITERATURE_V1_FINAL\\folds\\DS01_5x3_frozen.json: no recognised train/test keys"
+        ],
+        "sha256": "e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5",
+        "summary": {
+          "n": 80,
+          "p": 700,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "instrument=m5spec",
+            "corn samples shared across m5/mp5/mp6 instruments"
+          ],
+          "y_range": [
+            9.377,
+            10.993
+          ]
+        },
+        "split_file": null,
+        "split_status": "WILL_GENERATE (5-fold x3, seed 42)"
+      },
+      "corn_mp5_protein": {
+        "key": "corn_mp5_protein",
+        "block": "A",
+        "dataset": "Corn MP5",
+        "target": "Protein",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+        "candidates": [
+          "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\SpecAgent\\runtime_tmp\\round3b_lumir_recovered\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\SpecAgent\\worktrees\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate_pkg\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\CORN_M5_DS01_HISTORICAL_RECOVERY.zip",
+          "C:\\Yang\\光谱\\CORN_M5_M5ONLY_5x3_V1_RESULTS.zip",
+          "C:\\Yang\\光谱\\CORN_M5_MODEL_QUALIFICATION.zip",
+          "C:\\Yang\\光谱\\CORN_M5_PLSR_SERVER_PREFLIGHT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_CONTRIB4_REPLAY_RESULT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_CRITIC_FIX_ROUND1_SUPPLEMENT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_EXTERNAL_AUDIT_V1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_FOUR_TARGET_V2_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_M5_INFERENCE_CHECK.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MODEL_CRITIC_FIX_ROUND1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MODEL_INTEGRATION_V1_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MP6_LITERATURE_REPRODUCTION_V1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MP6_RUN_PLAN.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MVP_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MVP_V11_ACCEPTANCE.zip"
+        ],
+        "errors": [
+          "split predictions: SuiteError: Split directory C:\\Yang\\光谱\\SPECAGENT_MP5_HISTORICAL_RESULT_RECOVERY_V1\\OUTER_EVAL\\predictions: no valid fold JSONs found"
+        ],
+        "sha256": "e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5",
+        "summary": {
+          "n": 80,
+          "p": 700,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "instrument=mp5spec",
+            "corn samples shared across m5/mp5/mp6 instruments"
+          ],
+          "y_range": [
+            7.654,
+            9.711
+          ]
+        },
+        "split_file": null,
+        "split_status": "WILL_GENERATE (5-fold x3, seed 42)"
+      },
+      "corn_mp6_protein": {
+        "key": "corn_mp6_protein",
+        "block": "A",
+        "dataset": "Corn MP6",
+        "target": "Protein",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+        "candidates": [
+          "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\SpecAgent\\runtime_tmp\\round3b_lumir_recovered\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\SpecAgent\\worktrees\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\specagent_benchmark_v1_3_canary_unlock\\reports\\pre_canary_gate_pkg\\reports\\pre_canary_gate\\workstream_a\\fetched\\data\\corn\\corn.mat",
+          "C:\\Yang\\光谱\\CORN_M5_DS01_HISTORICAL_RECOVERY.zip",
+          "C:\\Yang\\光谱\\CORN_M5_M5ONLY_5x3_V1_RESULTS.zip",
+          "C:\\Yang\\光谱\\CORN_M5_MODEL_QUALIFICATION.zip",
+          "C:\\Yang\\光谱\\CORN_M5_PLSR_SERVER_PREFLIGHT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_CONTRIB4_REPLAY_RESULT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_CRITIC_FIX_ROUND1_SUPPLEMENT.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_EXTERNAL_AUDIT_V1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_FOUR_TARGET_V2_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_M5_INFERENCE_CHECK.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MODEL_CRITIC_FIX_ROUND1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MODEL_INTEGRATION_V1_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MP6_LITERATURE_REPRODUCTION_V1.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MP6_RUN_PLAN.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MVP_ACCEPTANCE.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORN_MVP_V11_ACCEPTANCE.zip"
+        ],
+        "errors": [
+          "split folds: SuiteError: Split directory C:\\Yang\\光谱\\MP6_OIL_SVR_BO_V2\\folds: no valid fold JSONs found"
+        ],
+        "sha256": "e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5",
+        "summary": {
+          "n": 80,
+          "p": 700,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\SpecAgent\\data\\external\\raw\\corn\\corn.mat",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "instrument=mp6spec",
+            "corn samples shared across m5/mp5/mp6 instruments"
+          ],
+          "y_range": [
+            7.654,
+            9.711
+          ]
+        },
+        "split_file": null,
+        "split_status": "WILL_GENERATE (5-fold x3, seed 42)"
+      },
+      "tecator_fat": {
+        "key": "tecator_fat",
+        "block": "A",
+        "dataset": "Tecator",
+        "target": "Fat",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_fat.npz",
+        "candidates": [
+          "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_fat.npz",
+          "C:\\Yang\\光谱\\SPECAGENT_EGTS_V1_2_1\\TECATOR_DECISION_PATH.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_EGTS_V1_2_1\\TECATOR_PAIRED_OOF.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_TECATOR_BENCH\\TECATOR_SAMPLE_MAPPING.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V13_DATA_BINDING\\TECATOR_ROW_MAPPING.csv",
+          "C:\\Yang\\光谱\\test\\tecator_single_WIDE_upload.csv",
+          "C:\\Yang\\光谱\\test\\tecator_single_mock.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_FOLD_METRICS.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Fat_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Protein_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_SAMPLE_MAPPING.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Water_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Fat_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Protein_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Water_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f0_frz_tec_f0.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f1_frz_tec_f1.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f1_frz_tec_f1_nofb.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f2_frz_tec_f2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f3_frz_tec_f3.csv"
+        ],
+        "errors": [],
+        "sha256": "a2fd1478e5858c03eabb524a12e8d0097d1816a1572038c27bb8cfc8acbb4fdf",
+        "summary": {
+          "n": 193,
+          "p": 100,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_fat.npz",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "generic npz"
+          ],
+          "y_range": [
+            0.9,
+            49.1
+          ]
+        },
+        "split_file": "C:\\Yang\\光谱\\SPECAGENT_FULL_V2\\TECATOR_15FOLD_OUTER_MEMBERS.json",
+        "split_status": "FROZEN_FILE"
+      },
+      "tecator_water": {
+        "key": "tecator_water",
+        "block": "A",
+        "dataset": "Tecator",
+        "target": "Water",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_water.npz",
+        "candidates": [
+          "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_water.npz",
+          "C:\\Yang\\光谱\\SPECAGENT_EGTS_V1_2_1\\TECATOR_DECISION_PATH.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_EGTS_V1_2_1\\TECATOR_PAIRED_OOF.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_TECATOR_BENCH\\TECATOR_SAMPLE_MAPPING.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V13_DATA_BINDING\\TECATOR_ROW_MAPPING.csv",
+          "C:\\Yang\\光谱\\test\\tecator_single_WIDE_upload.csv",
+          "C:\\Yang\\光谱\\test\\tecator_single_mock.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_FOLD_METRICS.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Fat_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Protein_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_SAMPLE_MAPPING.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Water_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Fat_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Protein_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Water_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f0_frz_tec_f0.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f1_frz_tec_f1.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f1_frz_tec_f1_nofb.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f2_frz_tec_f2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f3_frz_tec_f3.csv"
+        ],
+        "errors": [],
+        "sha256": "c19d0b57f8d49e5b8587607cccf614e9f69a21826cceeba822ccf171a0d59963",
+        "summary": {
+          "n": 193,
+          "p": 100,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_water.npz",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "generic npz"
+          ],
+          "y_range": [
+            39.3,
+            76.6
+          ]
+        },
+        "split_file": "C:\\Yang\\光谱\\SPECAGENT_FULL_V2\\TECATOR_15FOLD_OUTER_MEMBERS.json",
+        "split_status": "FROZEN_FILE"
+      },
+      "tecator_protein": {
+        "key": "tecator_protein",
+        "block": "A",
+        "dataset": "Tecator",
+        "target": "Protein",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_protein.npz",
+        "candidates": [
+          "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_protein.npz",
+          "C:\\Yang\\光谱\\SPECAGENT_EGTS_V1_2_1\\TECATOR_DECISION_PATH.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_EGTS_V1_2_1\\TECATOR_PAIRED_OOF.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_TECATOR_BENCH\\TECATOR_SAMPLE_MAPPING.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V13_DATA_BINDING\\TECATOR_ROW_MAPPING.csv",
+          "C:\\Yang\\光谱\\test\\tecator_single_WIDE_upload.csv",
+          "C:\\Yang\\光谱\\test\\tecator_single_mock.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_FOLD_METRICS.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Fat_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Protein_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_SAMPLE_MAPPING.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_FINAL_ARCHIVE_V1\\tecator\\TECATOR_Water_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Fat_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Protein_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_NEXT_FIGURES_SERVER_V1\\OUTER_AND_OOF_PREDICTIONS\\TECATOR_Water_SELECTED_SYSTEM_579.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f0_frz_tec_f0.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f1_frz_tec_f1.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f1_frz_tec_f1_nofb.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f2_frz_tec_f2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_PAPER_DATA_V1_stage\\fig5_predictions\\Tecator_f3_frz_tec_f3.csv"
+        ],
+        "errors": [],
+        "sha256": "5843fcb7036acec67388814cb53303888db77e8326dc78682b8bf7f264f8a72d",
+        "summary": {
+          "n": 193,
+          "p": 100,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\specagent_v3_inputs\\tecator_protein.npz",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "generic npz"
+          ],
+          "y_range": [
+            11.0,
+            21.8
+          ]
+        },
+        "split_file": "C:\\Yang\\光谱\\SPECAGENT_FULL_V2\\TECATOR_15FOLD_OUTER_MEMBERS.json",
+        "split_status": "FROZEN_FILE"
+      },
+      "coffee_barley": {
+        "key": "coffee_barley",
+        "block": "A",
+        "dataset": "Coffee-Barley Mixture",
+        "target": "Barley content",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\ZEROFIT_DATA_V1\\05_COFFEE_BARLEY\\coffee_barley_nir.csv",
+        "candidates": [
+          "C:\\Yang\\光谱\\ZEROFIT_DATA_V1\\05_COFFEE_BARLEY\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\CODEX_HANDOFF\\SPECAGENT_CODEX_SIX_DATASETS_SOURCE_BUNDLE_V1\\05_COFFEE_BARLEY\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_DATA_ASSETS\\Coffee_Barley\\raw\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Olives\\raw\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Coffee_Barley_Shared\\raw\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_UNIFIED_BENCHMARK_V1_R1_1\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Coffee\\coffee_barley_nir\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V11_SERVER_CHECK\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Coffee\\coffee_barley_nir\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_UNIFIED_BENCHMARK_V1_R1_1\\SPECAGENT_UNIFIED_BENCHMARK_V1_R1_1\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Coffee\\coffee_barley_nir\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V2_WORK\\v21\\staging\\ADD604E9EE82\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Coffee\\coffee_barley_nir\\coffee_barley_nir.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Olives\\raw\\coffee_barley_nir_14b208.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Olives\\raw\\coffee_barley_nir_ccf8aa.csv"
+        ],
+        "errors": [],
+        "sha256": "b267dae0f665ed89f4f9a4b8ee94bbc7e16efd9506172076aad7aa707d76ab6b",
+        "summary": {
+          "n": 158,
+          "p": 1501,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\ZEROFIT_DATA_V1\\05_COFFEE_BARLEY\\coffee_barley_nir.csv",
+          "has_official_split": true,
+          "has_groups": false,
+          "notes": [],
+          "n_train": 117,
+          "n_test": 41,
+          "y_range": [
+            0.0,
+            20.04
+          ]
+        },
+        "split_file": null,
+        "split_status": "OFFICIAL_PARTITION"
+      },
+      "shootout_assay": {
+        "key": "shootout_assay",
+        "block": "A",
+        "dataset": "NIR Shootout 2002",
+        "target": "Assay",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Shootout\\raw\\nir_shootout_2002.mat",
+        "candidates": [
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Shootout\\raw\\nir_shootout_2002.mat",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Shootout\\raw\\nir_shootout_2002.mat",
+          "C:\\Yang\\光谱\\data\\raw_recovered\\DS04_NIR_Shootout_2002\\_extracted\\nir_shootout_2002.mat",
+          "C:\\Yang\\光谱\\SPECAGENT_V2_WORK\\v21\\staging\\B1903EC83CE1\\DS04_NIR_Shootout_2002\\_extracted\\nir_shootout_2002.mat",
+          "C:\\Yang\\光谱\\SPECAGENT_SHOOTOUT_2002_V1_PHASE1_CORRECTED.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_SHOOTOUT_2002_V1_PHASE1_NESTED.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_SHOOTOUT_2002_V1_PREFLIGHT.zip",
+          "C:\\Yang\\光谱\\data\\raw_recovered\\DS04_NIR_Shootout_2002\\nir_shootout_2002.mat_.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\09_HANDOFF\\Shootout\\docs\\nir_shootout_2002.mat_.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\09_HANDOFF\\Shootout\\docs\\nir_shootout_2002.mat_.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Shootout\\raw\\nir_shootout_2002_cd6968.mat",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Shootout\\raw\\nir_shootout_2002_cd6968.mat"
+        ],
+        "errors": [],
+        "sha256": "129a32ec9e194e568cbd96a200c88aabeb347156081b5dfbb0120372fdd6c22a",
+        "summary": {
+          "n": 655,
+          "p": 650,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Shootout\\raw\\nir_shootout_2002.mat",
+          "has_official_split": true,
+          "has_groups": false,
+          "notes": [
+            "instrument_1",
+            "train=['calibrate', 'validate']",
+            "test=['test']"
+          ],
+          "n_train": 195,
+          "n_test": 460,
+          "y_range": [
+            151.60000610351562,
+            239.10000610351562
+          ]
+        },
+        "split_file": null,
+        "split_status": "OFFICIAL_PARTITION"
+      },
+      "cordoba_wheat_moisture": {
+        "key": "cordoba_wheat_moisture",
+        "block": "A",
+        "dataset": "Córdoba Wheat",
+        "target": "Moisture",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+        "candidates": [
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_V2\\raw\\extracted\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_MAIZE_EXT\\sensAIfood_UnivCordoba_v2.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_V2\\raw\\sensAIfood_UnivCordoba_v2.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_MAIZE_V2_DATASET.zip"
+        ],
+        "errors": [
+          "Wheat_sensAIfood_UnivCordoba_v2.csv: ParserError: Error tokenizing data. C error: Expected 2 fields in line 10, saw 4\n"
+        ],
+        "sha256": "5f6de8a090e8217a866d238ef9892a9f3601d78a47fbd1dcbf3be881fbe6529c",
+        "summary": {
+          "n": 149,
+          "p": 700,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "cereals=['wheat']"
+          ],
+          "y_range": [
+            7.4,
+            13.6999998
+          ]
+        },
+        "split_file": "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_REG_V11\\formal_Moisture\\FOLDS.json",
+        "split_status": "FROZEN_FILE"
+      },
+      "cordoba_wheat_protein": {
+        "key": "cordoba_wheat_protein",
+        "block": "A",
+        "dataset": "Córdoba Wheat",
+        "target": "Protein",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+        "candidates": [
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_V2\\raw\\extracted\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_MAIZE_EXT\\sensAIfood_UnivCordoba_v2.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_V2\\raw\\sensAIfood_UnivCordoba_v2.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_MAIZE_V2_DATASET.zip"
+        ],
+        "errors": [
+          "Wheat_sensAIfood_UnivCordoba_v2.csv: ParserError: Error tokenizing data. C error: Expected 2 fields in line 10, saw 4\n"
+        ],
+        "sha256": "5f6de8a090e8217a866d238ef9892a9f3601d78a47fbd1dcbf3be881fbe6529c",
+        "summary": {
+          "n": 149,
+          "p": 700,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "cereals=['wheat']"
+          ],
+          "y_range": [
+            8.6000004,
+            15.1999998
+          ]
+        },
+        "split_file": "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_REG_V11\\formal_Protein\\FOLDS.json",
+        "split_status": "FROZEN_FILE"
+      },
+      "gasoline_octane": {
+        "key": "gasoline_octane",
+        "block": "A",
+        "dataset": "Gasoline",
+        "target": "Octane",
+        "task": "regression",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\specagent_v3_inputs\\gasoline_octane.npz",
+        "candidates": [
+          "C:\\Yang\\光谱\\specagent_v3_inputs\\gasoline_octane.npz",
+          "C:\\Yang\\光谱\\VIP_STDCOEF_CURVES_FOR_FIG7\\data\\gasoline_octane_plsr_derived_mean_sd.csv",
+          "C:\\Yang\\光谱\\VIP_STDCOEF_CURVES_FOR_FIG7\\data\\gasoline_octane_plsr_derived_per_fold.csv"
+        ],
+        "errors": [],
+        "sha256": "b82a30f9ebafc917cf5b443365db0014662deb8c9971e5d7f650572fe70e3970",
+        "summary": {
+          "n": 60,
+          "p": 401,
+          "task": "regression",
+          "source": "C:\\Yang\\光谱\\specagent_v3_inputs\\gasoline_octane.npz",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "generic npz"
+          ],
+          "y_range": [
+            83.4,
+            89.6
+          ]
+        },
+        "split_file": "C:\\Yang\\光谱\\SPECAGENT_GASOLINE_FIVE_ARM_FINAL\\SPLITS\\OUTER_SPLIT_FROZEN.json",
+        "split_status": "FROZEN_FILE"
+      }
+    },
+    "B": {
+      "olives_cultivar": {
+        "key": "olives_cultivar",
+        "block": "B",
+        "dataset": "Olives",
+        "target": "Cultivar",
+        "task": "classification",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\ZEROFIT_DATA_V1\\06_OLIVES\\OLIVES_NIR.csv",
+        "candidates": [
+          "C:\\Yang\\光谱\\ZEROFIT_DATA_V1\\06_OLIVES\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\CODEX_HANDOFF\\SPECAGENT_CODEX_SIX_DATASETS_SOURCE_BUNDLE_V1\\06_OLIVES\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_DATA_ASSETS\\Olives\\raw\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Olives\\raw\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Olives\\raw\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_UNIFIED_BENCHMARK_V1_R1_1\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Olives\\olives_nir\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V11_SERVER_CHECK\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Olives\\olives_nir\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_UNIFIED_BENCHMARK_V1_R1_1\\SPECAGENT_UNIFIED_BENCHMARK_V1_R1_1\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Olives\\olives_nir\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V2_WORK\\v21\\staging\\ADD604E9EE82\\SPECAGENT_COFFEE_OLIVES_EXTRACTION_20261106\\extracted\\Olives\\olives_nir\\OLIVES_NIR.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Olives\\raw\\OLIVES_NIR_bf5d7e.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_FINAL\\01_RAW_DATA\\Olives\\raw\\OLIVES_NIR_d08f56.csv"
+        ],
+        "errors": [],
+        "sha256": "ece69e8619d71b46e10c1dc9c337503fb9c036b5c8a96cafc8de8f0805d83cab",
+        "summary": {
+          "n": 233,
+          "p": 1243,
+          "task": "classification",
+          "source": "C:\\Yang\\光谱\\ZEROFIT_DATA_V1\\06_OLIVES\\OLIVES_NIR.csv",
+          "has_official_split": true,
+          "has_groups": false,
+          "notes": [],
+          "n_train": 187,
+          "n_test": 46,
+          "classes": {
+            "Coquillo": 50,
+            "Leccino": 72,
+            "Taggiasca": 111
+          }
+        },
+        "split_file": null,
+        "split_status": "OFFICIAL_PARTITION"
+      },
+      "cordoba_grain": {
+        "key": "cordoba_grain",
+        "block": "B",
+        "dataset": "Córdoba Grain",
+        "target": "Cereal type",
+        "task": "classification",
+        "status": "FOUND",
+        "data_file": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+        "candidates": [
+          "C:\\Yang\\光谱\\SPECAGENT_MAIZE_EXT\\sensAIfood_UnivCordoba_v2.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_V2\\raw\\sensAIfood_UnivCordoba_v2.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_MAIZE_V2_DATASET.zip",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_V2\\raw\\extracted\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_MAIZE_EXT\\Maize_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_V2\\raw\\extracted\\Maize_sensAIfood_UnivCordoba_v2.csv",
+          "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Maize_sensAIfood_UnivCordoba_v2.csv"
+        ],
+        "errors": [
+          "sensAIfood_UnivCordoba_v2.zip: ParserError: Error tokenizing data. C error: Expected 2 fields in line 20, saw 4\n",
+          "sensAIfood_UnivCordoba_v2.zip: ParserError: Error tokenizing data. C error: Expected 2 fields in line 20, saw 4\n",
+          "SPECAGENT_CORDOBA_MAIZE_V2_DATASET.zip: ParserError: Error tokenizing data. C error: Expected 2 fields in line 20, saw 4\n",
+          "Wheat_sensAIfood_UnivCordoba_v2.csv: ParserError: Error tokenizing data. C error: Expected 2 fields in line 20, saw 4\n"
+        ],
+        "sha256": "5f6de8a090e8217a866d238ef9892a9f3601d78a47fbd1dcbf3be881fbe6529c",
+        "summary": {
+          "n": 468,
+          "p": 700,
+          "task": "classification",
+          "source": "C:\\Yang\\光谱\\SPECAGENT_V24_CODEX_READY_R2\\01_RAW_DATA\\Cordoba\\raw_cereal_classification\\Wheat_sensAIfood_UnivCordoba_v2.csv",
+          "has_official_split": false,
+          "has_groups": false,
+          "notes": [
+            "cereals=['maize', 'barley', 'wheat']"
+          ],
+          "classes": {
+            "barley": 178,
+            "maize": 141,
+            "wheat": 149
+          }
+        },
+        "split_file": "C:\\Yang\\光谱\\SPECAGENT_CORDOBA_1998\\classification_1998_sensitivity\\FOLDS.json",
+        "split_status": "FROZEN_FILE"
+      }
+    },
+    "C": {
+      "assets": {
+        "v2_dir": "C:\\Yang\\光谱\\baseline_outputs_v2\\table8",
+        "npz": "C:\\Yang\\光谱\\TECATOR_CANONICAL193_ASSET_AUDIT\\ASSET_FILES\\DS02_Tecator_canonical193_fat_development.npz",
+        "plan": "C:\\Yang\\光谱\\TECATOR_LC240_STOPPED_REVIEW\\LC_FROZEN_SAMPLING_PLAN.json",
+        "archive": "C:\\Yang\\光谱\\TECATOR_LC240_FINAL_RESULTS.zip"
+      },
+      "report": {
+        "v2_dir": {
+          "path": "C:\\Yang\\光谱\\baseline_outputs_v2\\table8",
+          "how": "search",
+          "alternatives": [
+            "C:\\Yang\\光谱\\SpecAgent_Frozen_Baselines_Baseline_Results_v2\\baseline_outputs_v2\\table8"
+          ]
+        },
+        "npz": {
+          "path": "C:\\Yang\\光谱\\TECATOR_CANONICAL193_ASSET_AUDIT\\ASSET_FILES\\DS02_Tecator_canonical193_fat_development.npz",
+          "sha256_matches_v2_pin": true,
+          "n_candidates": 3,
+          "alternatives": [
+            "C:\\Yang\\光谱\\TECATOR_LC240_RECOVERY\\assets\\DS02_Tecator_canonical193_fat_development.npz",
+            "C:\\Yang\\光谱\\SpecAgent\\live_client_guard_fix_v2\\config\\development\\DS02_Tecator_canonical193_fat_development.npz"
+          ]
+        },
+        "plan": {
+          "path": "C:\\Yang\\光谱\\TECATOR_LC240_STOPPED_REVIEW\\LC_FROZEN_SAMPLING_PLAN.json",
+          "sha256_matches_v2_pin": true,
+          "n_candidates": 3,
+          "alternatives": [
+            "C:\\Yang\\光谱\\TECATOR_LC240_FULL_V3_PREFLIGHT\\runner\\LC_FROZEN_SAMPLING_PLAN.json",
+            "C:\\Yang\\光谱\\TECATOR_LC240_RECOVERY\\runner\\LC_FROZEN_SAMPLING_PLAN.json"
+          ]
+        },
+        "archive": {
+          "path": "C:\\Yang\\光谱\\TECATOR_LC240_FINAL_RESULTS.zip",
+          "sha256_matches_v2_pin": true,
+          "n_candidates": 1,
+          "alternatives": []
+        },
+        "dry_run": {
+          "status": "OK",
+          "cases": 168,
+          "test_rows": 6480,
+          "full_available": true,
+          "v2_methods": [
+            "CNN1D",
+            "DIRECT_LLM",
+            "EXTRA_TREES",
+            "PLSR_SNV",
+            "SPECTRAL_MLP",
+            "SVR_RBF"
+          ],
+          "v2_llm_model": "deepseek-chat",
+          "notes": [
+            "inner folds of all 168 cases identical to v2 TRAIN_ONLY_FOLDS.json",
+            "FULL_V2_DIVERSE predictions loaded from TECATOR_LC240_FINAL_RESULTS.zip (168 cases)",
+            "v2 PLSR_SNV: 168/168 cases found",
+            "v2 SVR_RBF: 168/168 cases found",
+            "v2 EXTRA_TREES: 168/168 cases found",
+            "v2 CNN1D: 168/168 cases found",
+            "v2 SPECTRAL_MLP: 168/168 cases found",
+            "v2 DIRECT_LLM: 168/168 cases found"
+          ]
+        }
+      }
+    },
+    "D": {
+      "assets": {
+        "v2_dir": "C:\\Yang\\光谱\\baseline_outputs_v2\\table11",
+        "xlsx": "C:\\Yang\\光谱\\SPECAGENT_UNSEEN_SCHEME_A\\data_raw\\USDA_61815136.xlsx",
+        "splits": "C:\\Yang\\光谱\\SPECAGENT_UNSEEN_SCHEME_A\\splits",
+        "archive": "C:\\Yang\\光谱\\SPECAGENT_UNSEEN_SCHEME_A_FINAL_RESULTS.zip"
+      },
+      "report": {
+        "v2_dir": {
+          "path": "C:\\Yang\\光谱\\baseline_outputs_v2\\table11",
+          "how": "search",
+          "alternatives": [
+            "C:\\Yang\\光谱\\SpecAgent_Frozen_Baselines_Baseline_Results_v2\\baseline_outputs_v2\\table11"
+          ]
+        },
+        "xlsx": {
+          "path": "C:\\Yang\\光谱\\SPECAGENT_UNSEEN_SCHEME_A\\data_raw\\USDA_61815136.xlsx",
+          "sha256_matches_v2_pin": true,
+          "n_candidates": 1,
+          "alternatives": []
+        },
+        "splits": {
+          "path": "C:\\Yang\\光谱\\SPECAGENT_UNSEEN_SCHEME_A\\splits",
+          "how": "search (hash-matched to v2 RUN_IDENTITY)",
+          "alternatives": [
+            "C:\\Yang\\光谱\\baseline_outputs_v2\\table11\\checkpoints\\EXTRA_TREES",
+            "C:\\Yang\\光谱\\baseline_outputs_v2\\table11\\checkpoints\\PLSR_SNV",
+            "C:\\Yang\\光谱\\baseline_outputs_v2\\table11\\checkpoints\\SPECTRAL_MLP",
+            "C:\\Yang\\光谱\\baseline_outputs_v2\\table11\\checkpoints\\SVR_RBF"
+          ]
+        },
+        "archive": {
+          "path": "C:\\Yang\\光谱\\SPECAGENT_UNSEEN_SCHEME_A_FINAL_RESULTS.zip",
+          "sha256_matches_v2_pin": true,
+          "n_candidates": 1,
+          "alternatives": []
+        },
+        "dry_run": {
+          "status": "OK",
+          "cases": 10,
+          "test_rows": 984,
+          "full_available": true,
+          "v2_methods": [
+            "CNN1D",
+            "DIRECT_LLM",
+            "EXTRA_TREES",
+            "PLSR_SNV",
+            "SPECTRAL_MLP",
+            "SVR_RBF"
+          ],
+          "v2_llm_model": "deepseek-chat",
+          "notes": [
+            "inner folds of all 10 cases identical to v2 TRAIN_ONLY_FOLDS.json",
+            "FULL_V2_DIVERSE predictions loaded from SPECAGENT_UNSEEN_SCHEME_A_FINAL_RESULTS.zip (10 seeds)",
+            "v2 PLSR_SNV: 10/10 seeds found",
+            "v2 SVR_RBF: 10/10 seeds found",
+            "v2 EXTRA_TREES: 10/10 seeds found",
+            "v2 CNN1D: 10/10 seeds found",
+            "v2 SPECTRAL_MLP: 10/10 seeds found",
+            "v2 DIRECT_LLM: 10/10 seeds found"
+          ]
+        }
+      }
+    }
+  },
+  "missing": [],
+  "warnings": [
+    "corn_m5_moisture: no frozen split file found -> WILL_GENERATE (5-fold x3, seed 42) (saved under baseline_outputs_v3_unified/splits/ on first run)",
+    "corn_mp5_protein: no frozen split file found -> WILL_GENERATE (5-fold x3, seed 42) (saved under baseline_outputs_v3_unified/splits/ on first run)",
+    "corn_mp6_protein: no frozen split file found -> WILL_GENERATE (5-fold x3, seed 42) (saved under baseline_outputs_v3_unified/splits/ on first run)"
+  ],
+  "llm": {
+    "DeepSeek_Flash": {
+      "slot": "DeepSeek_Flash",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "url": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+      "model_id": "deepseek/deepseek-flash",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "max_tokens_cap": 16384,
+      "timeout": 180.0,
+      "concurrency": 4,
+      "http_retries": 6,
+      "parse_retries": 2,
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "prompt_suffix": "",
+      "enabled": true,
+      "api_key_present": true,
+      "api_key_source": "env:TOKENHUB_DEEPSEEK_API_KEY",
+      "proxy": "env",
+      "notes": ""
+    },
+    "Hy4_Flash": {
+      "slot": "Hy4_Flash",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "url": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+      "model_id": "hy4-flash",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "max_tokens_cap": 16384,
+      "timeout": 180.0,
+      "concurrency": 4,
+      "http_retries": 6,
+      "parse_retries": 2,
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "prompt_suffix": "",
+      "enabled": true,
+      "api_key_present": true,
+      "api_key_source": "env:TOKENHUB_HY4_API_KEY",
+      "proxy": "env",
+      "notes": ""
+    },
+    "MiMo_V2_6_Flash": {
+      "slot": "MiMo_V2_6_Flash",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "url": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+      "model_id": "mimo-v2.6-flash",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "max_tokens_cap": 16384,
+      "timeout": 180.0,
+      "concurrency": 4,
+      "http_retries": 6,
+      "parse_retries": 2,
+      "extra_body": {},
+      "prompt_suffix": "",
+      "enabled": true,
+      "api_key_present": true,
+      "api_key_source": "env:TOKENHUB_MIMO_API_KEY",
+      "proxy": "env",
+      "notes": ""
+    },
+    "Kimi_K2_6": {
+      "slot": "Kimi_K2_6",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "url": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+      "model_id": "kimi-k2.6",
+      "temperature": null,
+      "max_tokens": 1024,
+      "max_tokens_cap": 16384,
+      "timeout": 180.0,
+      "concurrency": 4,
+      "http_retries": 6,
+      "parse_retries": 2,
+      "extra_body": {},
+      "prompt_suffix": "",
+      "enabled": true,
+      "api_key_present": true,
+      "api_key_source": "env:TOKENHUB_KIMI_API_KEY",
+      "proxy": "env",
+      "notes": "thinking model; smoke_test auto-probes thinking-off / reasoning_effort params"
+    },
+    "Step_5_Preview": {
+      "slot": "Step_5_Preview",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "url": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+      "model_id": "step-5-preview",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "max_tokens_cap": 16384,
+      "timeout": 180.0,
+      "concurrency": 4,
+      "http_retries": 6,
+      "parse_retries": 2,
+      "extra_body": {},
+      "prompt_suffix": "",
+      "enabled": true,
+      "api_key_present": true,
+      "api_key_source": "env:TOKENHUB_STEP5_API_KEY",
+      "proxy": "env",
+      "notes": ""
+    }
+  },
+  "v2_llm_model": {
+    "C": "deepseek-chat",
+    "D": "deepseek-chat"
+  },
+  "v2_llm_slot": {
+    "C": null,
+    "D": null
+  }
+}

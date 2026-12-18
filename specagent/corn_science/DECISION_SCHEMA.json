@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CORN_SCIENCE_DECISION_V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "request_id",
+    "request_sha256",
+    "model",
+    "action",
+    "target",
+    "candidate_id",
+    "band_id",
+    "hypothesis",
+    "rationale",
+    "expected_effect",
+    "falsification",
+    "citations",
+    "review"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string"
+    },
+    "request_sha256": {
+      "type": "string",
+      "pattern": "^[A-F0-9]{64}$"
+    },
+    "model": {
+      "type": "object"
+    },
+    "action": {
+      "enum": [
+        "TEST",
+        "HYPOTHESIS_ONLY",
+        "STOP"
+      ]
+    },
+    "target": {
+      "enum": [
+        "moisture",
+        "oil",
+        "protein",
+        "starch",
+        null
+      ]
+    },
+    "candidate_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "band_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hypothesis": {
+      "type": "string",
+      "maxLength": 512,
+      "minLength": 1
+    },
+    "rationale": {
+      "type": "string",
+      "maxLength": 512,
+      "minLength": 1
+    },
+    "expected_effect": {
+      "type": "string",
+      "maxLength": 512,
+      "minLength": 1
+    },
+    "falsification": {
+      "type": "string",
+      "maxLength": 512,
+      "minLength": 1
+    },
+    "citations": {
+      "type": "array",
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "receipt_ids",
+        "state",
+        "reason"
+      ],
+      "properties": {
+        "receipt_ids": {
+          "type": "array",
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "state": {
+          "enum": [
+            "NOT_YET_TESTED",
+            "RETAIN",
+            "REJECT",
+            "REVISE",
+            "INSUFFICIENT_EVIDENCE"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 512,
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "$comment": "Maximum scientific text length is 512 UTF-16 code units (schema maxLength is a code-point upper bound); runtime additionally validates exact request/model binding, catalogue membership, target availability, evidence provenance, remaining fits and native-axis eligibility. No metrics or arbitrary code fields exist.",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "action": {
+            "enum": [
+              "STOP",
+              "HYPOTHESIS_ONLY"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "candidate_id": {
+            "type": "null"
+          },
+          "band_id": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "policy": "PINNED_LOCAL_ADAPTATION_4_FILES_OTHER_11_BYTE_IDENTICAL",
+  "files": {
+    "vendor/v4/specagent_v4/__init__.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\__init__.py",
+      "sha256": "E97819A0BD625E16AA95F6A116DA70EA8B4B30DF10067BB2AFC228A3DCC1C44D"
+    },
+    "vendor/v4/specagent_v4/common.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\common.py",
+      "sha256": "77CBD747B151C58C74D2455B5B2E4AAACBFF4553C9A96E8538C0D5D192622155"
+    },
+    "vendor/v4/specagent_v4/data.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\data.py",
+      "sha256": "778D46D423A33A4A53AA85B59CBE05903A03854DA49CE1C240810231CC03FD85",
+      "base_sha256": "C16512A71AB3F2C3C9ACA1A42966DEE34718484F2408849F56C2434C66B753AC",
+      "adaptation": "APPROVED_T1_T4_PROFILE_OR_SEGMENT_METADATA_ONLY"
+    },
+    "vendor/v4/specagent_v4/engine.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\engine.py",
+      "sha256": "5211416B80350D9451EC9C018B825B7E808AD4108816096F381FB8CD682BFEEC",
+      "base_sha256": "109F23220C85EB4A7E9E3D13490C90265A836967E081AFD50331759DFEEF95A3",
+      "adaptation": "APPROVED_T1_T4_PROFILE_OR_SEGMENT_METADATA_ONLY"
+    },
+    "vendor/v4/specagent_v4/numerical.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\numerical.py",
+      "sha256": "E4A2F97186F6F60C23F8B93368D621045E22667DBBF615331A2924D1A349237C",
+      "base_sha256": "A9CC757C5FF68872530A086A7087CE0B48F51D8B7BCA16C666D25A0D0FAB210B",
+      "adaptation": "APPROVED_T1_T4_PROFILE_OR_SEGMENT_METADATA_ONLY"
+    },
+    "vendor/v4/specagent_v4/protocol.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\protocol.py",
+      "sha256": "26EF41F83BA240E94C9A95C82D90C25691F7EBC6CD97589CEC640C3C8AC64041"
+    },
+    "vendor/v4/specagent_v4/search.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\search.py",
+      "sha256": "A684F6FCAEF4644824706340E50B332852585E0F862816C4A24B01E0661E5A1F"
+    },
+    "vendor/v4/specagent_v4/space.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_V4_Gated_Agent_Integration_V1\\specagent_v4\\space.py",
+      "sha256": "C26DB7AC924729E05814557E586DD9748006A618C801DE1C3BEC613AB7F0386F"
+    },
+    "vendor/gp/v3_optimizers.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_Joint_Diverse_Init_V1\\reference\\gp\\v3_optimizers.py",
+      "sha256": "B979DFF710ABBFC5C10B4168B084E286E9486A68CA1034981FFB9344E1266B8C"
+    },
+    "vendor/gp/contracts.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_Joint_Diverse_Init_V1\\reference\\gp\\contracts.py",
+      "sha256": "212A5F564FED9CE1214D5D4A7E7013BFDC706ACF6DEBC175034800CC3D49B00E"
+    },
+    "vendor/selection_guard.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_Joint_Diverse_Init_V1\\reference\\selection_guard.py",
+      "sha256": "AC7E9CE144B9B1CCA4D6A5D7D72D6126D4B8FF7F5546E18C8504BCE8891642D5"
+    },
+    "vendor/external_loader.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_Budget_Aware_Science_Patch_V1_1\\source\\science_lab\\external.py",
+      "sha256": "DFB53C2C696C24C5A46F6DDA07FB30D0278D0566936437E221E18E5EF9F8DBF6",
+      "base_sha256": "A895613AF8C81B92864B884E63A56424A06147DF30FEBF992215940071594BA2",
+      "adaptation": "APPROVED_T1_T4_PROFILE_OR_SEGMENT_METADATA_ONLY"
+    },
+    "vendor/fair_reference/fair_models.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_Fair_Baseline_Sprint_V1\\src\\specagent_fair\\models.py",
+      "sha256": "59014BB1F50604193DB0BBDBD566E183FE1C4C8DAB177043FE4F0734806712F4"
+    },
+    "vendor/fair_reference/specagent_rigor/core.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_Tecator_Scientific_Integration_V1\\src\\specagent_rigor\\core.py",
+      "sha256": "D1B0BE6460670650D5436D3055C31B4A03813B43BE72755B91EA71548DCF3EE4"
+    },
+    "vendor/fair_reference/specagent_rigor/__init__.py": {
+      "original": "D:\\文档\\ChatGPT\\光谱论文\\SpecAgent_Tecator_Scientific_Integration_V1\\src\\specagent_rigor\\__init__.py",
+      "sha256": "476B2EF7CB7215ABF3A50FE6F2B4CEE02FB35BCEEC480070E8685CB5556EDE52"
+    }
+  },
+  "adapted_files": [
+    "vendor/v4/specagent_v4/data.py",
+    "vendor/v4/specagent_v4/engine.py",
+    "vendor/v4/specagent_v4/numerical.py",
+    "vendor/external_loader.py"
+  ]
+}

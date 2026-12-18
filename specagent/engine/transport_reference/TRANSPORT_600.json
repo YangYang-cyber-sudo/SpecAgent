@@ -1,0 +1,62 @@
+{
+  "schema": "HEADLESS_CLI_ONESHOT_V1",
+  "launcher": {
+    "path": "C:\\Users\\Administrator\\AppData\\Roaming\\io.github.hairyf.deepseek-harness-desktop\\runtime\\node.exe",
+    "sha256": "BAE898ADD4643FCF890A83AD8AE56E20DCE7E781CAB161A53991CEBA70C99FFB"
+  },
+  "entry": {
+    "path": "C:\\Users\\Administrator\\AppData\\Roaming\\io.github.hairyf.deepseek-harness-desktop\\dependencies\\dsh\\node_modules\\@deepseek-ai\\dsh\\lib\\bin.js",
+    "sha256": "0FF7F1D72C4E0CBE14001709C81E20A04B70464118A7F78568952988E28F2AC5"
+  },
+  "launch_mode": "NODE_JS",
+  "profile": "specagent-isolated",
+  "input_mode": "BOUND_REQUEST_FILE",
+  "profile_assets": [
+    {
+      "path": "C:\\Users\\Administrator\\.dsh\\profiles\\specagent-isolated\\package.json",
+      "sha256": "921680DE8D208CD30D37FF8E9A8F47E7E39D455C0D0FC90A2D40EB7F6B7F65E8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.dsh\\profiles\\specagent-isolated\\cordis.patch.yml",
+      "sha256": "455942F242D671AA5A5714308D4A6F47A66CF83B4EE7A8285F2362E8F85B0E3C"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.dsh\\profiles\\specagent-isolated\\node_modules\\specagent-bundle\\package.json",
+      "sha256": "06E180E026577AB2CDCBE6BEC1BC5A1D05E5C57E367B3F6A071853E911BE8519"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.dsh\\profiles\\specagent-isolated\\node_modules\\specagent-bundle\\cordis.patch.yml",
+      "sha256": "ACAE8350720F87CC8EACD1E04EE137FADC7F6362618202F3EA80F5FFBD6CFCA7"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.dsh\\profiles\\specagent-isolated\\node_modules\\specagent-bundle\\lib\\index.mjs",
+      "sha256": "C8631DBC5816E0A2707EB5A01B3207D812CF132B391CAC630731FF1B41625C4F"
+    }
+  ],
+  "model_profile": {
+    "display_name": "DeepSeek-V4.1-Flash",
+    "ui_id": "1017",
+    "reasoning": "High",
+    "api_model_id": "UNKNOWN",
+    "source": "SERVER_DSH_SELF"
+  },
+  "environment_keys": [
+    "SystemRoot",
+    "WINDIR",
+    "COMSPEC",
+    "USERPROFILE",
+    "APPDATA",
+    "LOCALAPPDATA",
+    "TEMP",
+    "TMP",
+    "PATH",
+    "PATHEXT"
+  ],
+  "environment_sha256": "16C588A673EECA5F39EBBD9A5282AD09C3018E918EF08E2BE74CE01EF7C03173",
+  "capability_evidence": {
+    "path": "C:\\Yang\\光谱\\SpecAgent\\extensions\\autonomous_study_v2_2_headless_v2\\runs\\headless_binding_001\\ISOLATION_REVIEW.json",
+    "sha256": "FBE91398E7720B8FC4372FDCACE41750E6CAE41103274E69EB0721F1DF2AF737"
+  },
+  "timeout_seconds": 600,
+  "max_prompt_utf16": 24000
+}

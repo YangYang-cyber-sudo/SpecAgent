@@ -1,0 +1,22 @@
+{
+  "schema": "CORN_MULTI_AGENT_TEST_STATUS_V1",
+  "local": {
+    "python": "3.9.23",
+    "tests_passed": 25,
+    "tests_failed": 0,
+    "tests_skipped": 0,
+    "synthetic_estimator_fits": 3,
+    "real_data_estimator_fits": 0,
+    "real_llm_calls": 0,
+    "holdout_reads": 0,
+    "headless": "MOCK_ONLY_NOT_A_REAL_TRANSPORT_VALIDATION",
+    "model_hash_and_binding_checks": "4_OF_4_PASS_WITHOUT_DESERIALIZATION",
+    "four_model_load_and_inference": "MOCK_ONLY_NOT_REAL_MODEL_INFERENCE",
+    "log": "TEST_LOG.txt"
+  },
+  "frozen_engine_files_verified": 109,
+  "bound_webapp_interfaces_verified": 8,
+  "server_new_workflow": "NOT_RUN",
+  "reviewed_quantitative_model_prediction": "NOT_RUN_REQUIRES_SEPARATE_APPROVAL_AND_COMPATIBLE_MODEL",
+  "historical_evidence": "SERVER_ACCEPTED_DEVELOPMENT_INNER_REFERENCE_ONLY"
+}

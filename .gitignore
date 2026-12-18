@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+*.jsonl
+*.log
+llm_keys.env
+llm_config.local.json
+.env
+.credentials.yaml
+work/
+checkpoints/
+*.zip

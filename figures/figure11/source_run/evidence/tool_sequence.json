@@ -1,0 +1,93 @@
+{
+ "schema": "FIGURE7_TOOL_SEQUENCE_V2",
+ "sub_run_id": "single_6d6335cd377a44e7a1eb7358e750cf7f",
+ "ordered_events": [
+  {
+   "index": 0,
+   "kind": "LLM_CALL",
+   "llm_action": "candidate",
+   "provider_response_id": "0ac536ec-f470-40f7-a6d3-e939e410a044"
+  },
+  {
+   "index": 1,
+   "kind": "TOOL_CALL",
+   "tool": "candidate",
+   "auto_executed": false,
+   "status": null
+  },
+  {
+   "index": 2,
+   "kind": "LLM_CALL",
+   "llm_action": "predict",
+   "provider_response_id": "c1430c0d-4305-427a-83bd-4b5b97eca5d5"
+  },
+  {
+   "index": 3,
+   "kind": "TOOL_CALL",
+   "tool": "predict",
+   "auto_executed": false,
+   "status": "RESEARCH_CANDIDATE_PREDICTION"
+  },
+  {
+   "index": 4,
+   "kind": "LLM_CALL",
+   "llm_action": "interpret",
+   "provider_response_id": "f9525fb7-8ff9-4975-b2d6-3bfb362e46e9"
+  },
+  {
+   "index": 5,
+   "kind": "TOOL_CALL",
+   "tool": "interpret",
+   "auto_executed": false,
+   "status": "MODEL_ASSOCIATION_ONLY"
+  },
+  {
+   "index": 6,
+   "kind": "LLM_CALL",
+   "llm_action": "finish",
+   "provider_response_id": "44988887-68a2-44ac-828b-42126229f3e2"
+  },
+  {
+   "index": 7,
+   "kind": "TOOL_CALL",
+   "tool": "diagnose",
+   "auto_executed": true,
+   "status": "PASS_STRUCTURAL"
+  }
+ ],
+ "llm_actions": [
+  "candidate",
+  "predict",
+  "interpret",
+  "finish"
+ ],
+ "tool_calls": [
+  {
+   "tool": "candidate",
+   "auto_executed": false,
+   "index": 1
+  },
+  {
+   "tool": "predict",
+   "auto_executed": false,
+   "index": 3
+  },
+  {
+   "tool": "interpret",
+   "auto_executed": false,
+   "index": 5
+  },
+  {
+   "tool": "diagnose",
+   "auto_executed": true,
+   "index": 7
+  }
+ ],
+ "diagnose": {
+  "auto_executed": true,
+  "after_finish": true,
+  "executed_by": "SERVICE_ORCHESTRATION_LAYER",
+  "llm_initiated": false
+ },
+ "note": "the four LLM decisions are candidate, predict, interpret, finish. diagnose is NOT among them."
+}

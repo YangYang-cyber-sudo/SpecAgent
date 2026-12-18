@@ -1,0 +1,62 @@
+{
+  "schema": "EXPORTED_TRAIN_RANK_STRUCTURE_ONLY",
+  "source_zip_sha256": "CEA90FF990869617A71F066EF4C05512CD5C445AEA4FCA5C9161DAE58730BEC5",
+  "source_member": "evidence/RANK_ANALYSIS.json",
+  "source_member_sha256": "D7819466E3F4582B00C1F7CB961605373131F3CE410F8A064F4F3DFDC2B848CC",
+  "inner_folds_rank": [
+    {
+      "inner_fold": 0,
+      "training_recipes": [
+        "R562",
+        "R568"
+      ],
+      "rank": 1,
+      "singular_values": [
+        0.012777545374653204,
+        1.2422090500023911e-15
+      ],
+      "n_train": 3765
+    },
+    {
+      "inner_fold": 1,
+      "training_recipes": [
+        "R568",
+        "R861"
+      ],
+      "rank": 1,
+      "singular_values": [
+        0.07206485251669884,
+        1.2566534890561242e-15
+      ],
+      "n_train": 4623
+    },
+    {
+      "inner_fold": 2,
+      "training_recipes": [
+        "R562",
+        "R861"
+      ],
+      "rank": 1,
+      "singular_values": [
+        0.06598484188210464,
+        1.3516203858812044e-15
+      ],
+      "n_train": 6922
+    }
+  ],
+  "deployed": {
+    "rank": 2,
+    "singular_values": [
+      0.07967709836568547,
+      0.011193688289941302,
+      2.127136093105688e-15
+    ],
+    "training_recipes": [
+      "R562",
+      "R568",
+      "R861"
+    ],
+    "shrinkage": 0.5811216611415148
+  },
+  "outer_direction_effects": "NOT_INCLUDED;NOT_USED_FOR_RANK_OR_PARAMETER_SELECTION"
+}

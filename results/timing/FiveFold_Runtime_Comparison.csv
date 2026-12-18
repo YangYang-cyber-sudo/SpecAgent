@@ -1,0 +1,6 @@
+﻿Dataset,N_folds,Folds,ML_5methods_s,DL_5methods_s,SpecAgent_s,LLM_mean_slot_s,LLM_all_slots_sum_s,LLM_max_slot_s,LLM_DeepSeek_Flash_s,LLM_Hy4_Flash_s,LLM_Step_5_Preview_s,LLM_MiMo_V2_6_Flash_s,LLM_Kimi_K2_6_s
+tecator_fat,5,fold1;fold2;fold3;fold4;fold5,141.39,174.98,248.79,3624.77,18123.84,13249.13,759.63,287.19,2441.11,1386.78,13249.13
+tecator_water,5,fold1;fold2;fold3;fold4;fold5,141.2,212.64,269.11,7083.36,35416.82,16741.66,1039.94,273.84,16741.66,5444.51,11916.86
+tecator_protein,5,fold1;fold2;fold3;fold4;fold5,149.18,144.22,309.74,6705.39,33526.93,15883.08,1378.06,304.95,15883.08,4679.69,11281.14
+gasoline_octane,5,seed42_outer0;seed42_outer1;seed42_outer2;seed43_outer0;seed43_outer1,99.33,22.76,415.98,2861.56,14307.82,4839.09,2658.98,132.58,4839.09,1912.62,4764.55
+shootout_assay,1,official,135.89,50.27,44.35,19839.23,99196.13,46069.07,11542.79,746.86,46069.07,12115.13,28722.28

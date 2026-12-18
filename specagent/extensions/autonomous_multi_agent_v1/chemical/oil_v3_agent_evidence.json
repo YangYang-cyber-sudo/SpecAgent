@@ -1,0 +1,1667 @@
+{
+  "schema": "NIR_INTERPRETATION_V1",
+  "scope": "DEVELOPMENT_ONLY_NONBLIND",
+  "source_archive_sha256": "048CD8927E216964512C76600B3DB1EA4825F993C689714516958CC5217D90CB",
+  "material": "corn",
+  "axis_unit": "nm",
+  "axis_verified": true,
+  "axis_evidence": "V3 frozen M5 analysis",
+  "bands": [
+    {
+      "lo_nm": 1700.0,
+      "hi_nm": 1750.0,
+      "metrics": {
+        "vip": {
+          "mean": 1.4031331810068062,
+          "sd_sample": 0.1545777842724649,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.027000196081394017,
+          "sd_sample": 0.004988585038719068,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.04184545914158331,
+          "sd_sample": 0.018206314852389213,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.027020076821249007,
+          "sd_sample": 0.02366260395701591,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 1.3505803764511488,
+          "abs_coefficient": 0.030320332705119024,
+          "permutation_delta_rmse": 0.04865664123394634,
+          "ablation_delta_rmse": 0.06661136249062236
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 1.2762101594612725,
+          "abs_coefficient": 0.021429852387528984,
+          "permutation_delta_rmse": 0.005929283919350897,
+          "ablation_delta_rmse": -0.0023734094286152335
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 1.4345168619873836,
+          "abs_coefficient": 0.03017290577113132,
+          "permutation_delta_rmse": 0.051503479778909636,
+          "ablation_delta_rmse": 0.03065652323656748
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 1.351134273769404,
+          "abs_coefficient": 0.03155407303820919,
+          "permutation_delta_rmse": 0.05147707882321086,
+          "ablation_delta_rmse": 0.014564716918689075
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 1.3071006998961556,
+          "abs_coefficient": 0.019985406088057687,
+          "permutation_delta_rmse": 0.053339850308904604,
+          "ablation_delta_rmse": 0.03630151142976115
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 1.6992567144754724,
+          "abs_coefficient": 0.028538606498317905,
+          "permutation_delta_rmse": 0.0401664207851775,
+          "ablation_delta_rmse": 0.016359756280469206
+        }
+      ],
+      "literature": [
+        {
+          "id": "fatemi_starch_range",
+          "source": "FATEMI_2022",
+          "lo_nm": 1452,
+          "hi_nm": 1770,
+          "kind": "SPAN_ENVELOPE",
+          "family": "Corn starch predictive interval",
+          "vibration": "UNKNOWN",
+          "bond": "UNKNOWN",
+          "constituent": "starch (predictive sub-bands)",
+          "level": "CORN_PREDICTIVE_ENVELOPE",
+          "caveat": "Five selected bands lie within a broad envelope; overlap does not identify the selected bands or a chemical bond.",
+          "overlap_nm": 50.0,
+          "overlap_fraction": 1.0,
+          "reference": {
+            "citation": "Fatemi A, Singh V, Kamruzzaman M. Food Chemistry 383, 132442 (2022).",
+            "doi": "10.1016/j.foodchem.2022.132442",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35182865/",
+            "basis": "Primary corn-prediction study, abstract; reported ranges enclose selected bands and do not establish a bond assignment."
+          }
+        },
+        {
+          "id": "sunflower_1724",
+          "source": "JIMENEZ_2026",
+          "lo_nm": 1724,
+          "hi_nm": 1724,
+          "kind": "POINT",
+          "family": "C–H first overtone",
+          "vibration": "first overtone of C–H vibrations",
+          "bond": "C–H",
+          "constituent": "fatty groups in sunflower oil",
+          "level": "TRANSFERRED_OTHER_MATRIX",
+          "caveat": "Approximate reported peak in sunflower oil; transfer to corn M5 must be independently checked.",
+          "overlap_nm": null,
+          "overlap_fraction": null,
+          "reference": {
+            "citation": "Jiménez-Hernández G et al. Foods 15, 682 (2026).",
+            "doi": "10.3390/foods15040682",
+            "url": "https://digibug.ugr.es/bitstream/handle/10481/110952/foods-15-00682.pdf?isAllowed=y&sequence=1",
+            "basis": "Primary sunflower-oil study; section 3.1.2 reports literature-based peak assignments. Different matrix and instrument from corn M5."
+          }
+        }
+      ],
+      "literature_status": "CANDIDATE_ONLY",
+      "overlapping_assignment": "MULTIPLE_CANDIDATE_ASSOCIATIONS",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 2200.0,
+      "hi_nm": 2250.0,
+      "metrics": {
+        "vip": {
+          "mean": 1.0824726482387415,
+          "sd_sample": 0.022263486242775934,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.02079574131664693,
+          "sd_sample": 0.004083476757179016,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.017906148662603868,
+          "sd_sample": 0.01923002655883474,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.00697613066438956,
+          "sd_sample": 0.006503467079887235,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 1.0431669902083571,
+          "abs_coefficient": 0.017233360981135575,
+          "permutation_delta_rmse": -6.861925317875329e-05,
+          "ablation_delta_rmse": -0.005407129385919002
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 1.079366528449829,
+          "abs_coefficient": 0.020809330448791404,
+          "permutation_delta_rmse": 0.004723240689401556,
+          "ablation_delta_rmse": 0.0098596815589405
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 1.0992864485613316,
+          "abs_coefficient": 0.02697918329705449,
+          "permutation_delta_rmse": 0.022486679521487085,
+          "ablation_delta_rmse": 0.005026899660570003
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 1.076059872476394,
+          "abs_coefficient": 0.02126302265077801,
+          "permutation_delta_rmse": 0.04803725533812587,
+          "ablation_delta_rmse": 0.012029339861750095
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 1.1050946565149098,
+          "abs_coefficient": 0.015542149447445617,
+          "permutation_delta_rmse": 0.0016912301602621416,
+          "ablation_delta_rmse": 0.010055014861712133
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 1.0918613932216272,
+          "abs_coefficient": 0.02294740107467648,
+          "permutation_delta_rmse": 0.030567105519525316,
+          "ablation_delta_rmse": 0.010292977429283631
+        }
+      ],
+      "literature": [
+        {
+          "id": "fatemi_oil_range",
+          "source": "FATEMI_2022",
+          "lo_nm": 2176,
+          "hi_nm": 2304,
+          "kind": "SPAN_ENVELOPE",
+          "family": "Corn oil predictive interval",
+          "vibration": "UNKNOWN",
+          "bond": "UNKNOWN",
+          "constituent": "oil (predictive sub-bands)",
+          "level": "CORN_PREDICTIVE_ENVELOPE",
+          "caveat": "Six selected bands lie within a broad envelope; the entire envelope is not proven informative or chemically assigned.",
+          "overlap_nm": 50.0,
+          "overlap_fraction": 1.0,
+          "reference": {
+            "citation": "Fatemi A, Singh V, Kamruzzaman M. Food Chemistry 383, 132442 (2022).",
+            "doi": "10.1016/j.foodchem.2022.132442",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35182865/",
+            "basis": "Primary corn-prediction study, abstract; reported ranges enclose selected bands and do not establish a bond assignment."
+          }
+        },
+        {
+          "id": "silage_2210",
+          "source": "PASCOA_2026",
+          "lo_nm": 2210,
+          "hi_nm": 2210,
+          "kind": "POINT",
+          "family": "N–H amide (other matrix)",
+          "vibration": "N–H stretching in amide bonds",
+          "bond": "N–H",
+          "constituent": "amino acids and phospholipids (reported association)",
+          "level": "TRANSFERRED_OTHER_MATRIX",
+          "caveat": "Literature-cited possible assignment in corn silage mineral models, not confirmed for corn M5 oil.",
+          "overlap_nm": null,
+          "overlap_fraction": null,
+          "reference": {
+            "citation": "Páscoa RNMJ et al. Agriculture 16, 2245 (2026).",
+            "doi": "10.3390/agriculture16202245",
+            "url": "https://www.mdpi.com/2077-0472/16/20/2245",
+            "basis": "Corn-silage mineral study, table 4; approximate, literature-cited spectral assignments, transferred across matrix and task."
+          }
+        }
+      ],
+      "literature_status": "CANDIDATE_ONLY",
+      "overlapping_assignment": "MULTIPLE_CANDIDATE_ASSOCIATIONS",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 2300.0,
+      "hi_nm": 2350.0,
+      "metrics": {
+        "vip": {
+          "mean": 1.4335972229058813,
+          "sd_sample": 0.18744877196135715,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.01665663897622192,
+          "sd_sample": 0.005745448974442521,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.04725548971980777,
+          "sd_sample": 0.04210130813888958,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.00132029788282894,
+          "sd_sample": 0.0037297609609141845,
+          "positive": 3,
+          "negative": 3,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 1.365733614678897,
+          "abs_coefficient": 0.012823147078787279,
+          "permutation_delta_rmse": 0.04865273159187231,
+          "ablation_delta_rmse": -0.0002728600349251875
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 1.3245504803313557,
+          "abs_coefficient": 0.02033612668246335,
+          "permutation_delta_rmse": 0.04439668908270154,
+          "ablation_delta_rmse": -0.0027056192214744423
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 1.756123032365218,
+          "abs_coefficient": 0.02671124585647919,
+          "permutation_delta_rmse": 0.12483017482278203,
+          "ablation_delta_rmse": -0.00254000757394178
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 1.2395759278834062,
+          "abs_coefficient": 0.011938334354221085,
+          "permutation_delta_rmse": 0.040974851631391085,
+          "ablation_delta_rmse": 0.004329593627022496
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 1.367384915670346,
+          "abs_coefficient": 0.013940980844469873,
+          "permutation_delta_rmse": -0.001019446667185365,
+          "ablation_delta_rmse": 0.006275893375437783
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 1.548215366506065,
+          "abs_coefficient": 0.014189999040910752,
+          "permutation_delta_rmse": 0.02569793785728498,
+          "ablation_delta_rmse": 0.0028347871248547707
+        }
+      ],
+      "literature": [
+        {
+          "id": "fatemi_oil_range",
+          "source": "FATEMI_2022",
+          "lo_nm": 2176,
+          "hi_nm": 2304,
+          "kind": "SPAN_ENVELOPE",
+          "family": "Corn oil predictive interval",
+          "vibration": "UNKNOWN",
+          "bond": "UNKNOWN",
+          "constituent": "oil (predictive sub-bands)",
+          "level": "CORN_PREDICTIVE_ENVELOPE",
+          "caveat": "Six selected bands lie within a broad envelope; the entire envelope is not proven informative or chemically assigned.",
+          "overlap_nm": 4.0,
+          "overlap_fraction": 0.08,
+          "reference": {
+            "citation": "Fatemi A, Singh V, Kamruzzaman M. Food Chemistry 383, 132442 (2022).",
+            "doi": "10.1016/j.foodchem.2022.132442",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35182865/",
+            "basis": "Primary corn-prediction study, abstract; reported ranges enclose selected bands and do not establish a bond assignment."
+          }
+        },
+        {
+          "id": "sunflower_2308",
+          "source": "JIMENEZ_2026",
+          "lo_nm": 2308,
+          "hi_nm": 2308,
+          "kind": "POINT",
+          "family": "C–H combination",
+          "vibration": "combination bands associated with C–H stretching",
+          "bond": "C–H",
+          "constituent": "fatty acids in sunflower oil",
+          "level": "TRANSFERRED_OTHER_MATRIX",
+          "caveat": "Approximate peak in sunflower oil, not proof of a unique corn constituent.",
+          "overlap_nm": null,
+          "overlap_fraction": null,
+          "reference": {
+            "citation": "Jiménez-Hernández G et al. Foods 15, 682 (2026).",
+            "doi": "10.3390/foods15040682",
+            "url": "https://digibug.ugr.es/bitstream/handle/10481/110952/foods-15-00682.pdf?isAllowed=y&sequence=1",
+            "basis": "Primary sunflower-oil study; section 3.1.2 reports literature-based peak assignments. Different matrix and instrument from corn M5."
+          }
+        },
+        {
+          "id": "sunflower_2348",
+          "source": "JIMENEZ_2026",
+          "lo_nm": 2348,
+          "hi_nm": 2348,
+          "kind": "POINT",
+          "family": "C–H combination",
+          "vibration": "combination bands associated with C–H stretching",
+          "bond": "C–H",
+          "constituent": "fatty acids in sunflower oil",
+          "level": "TRANSFERRED_OTHER_MATRIX",
+          "caveat": "Approximate peak in sunflower oil, not proof of a unique corn constituent.",
+          "overlap_nm": null,
+          "overlap_fraction": null,
+          "reference": {
+            "citation": "Jiménez-Hernández G et al. Foods 15, 682 (2026).",
+            "doi": "10.3390/foods15040682",
+            "url": "https://digibug.ugr.es/bitstream/handle/10481/110952/foods-15-00682.pdf?isAllowed=y&sequence=1",
+            "basis": "Primary sunflower-oil study; section 3.1.2 reports literature-based peak assignments. Different matrix and instrument from corn M5."
+          }
+        },
+        {
+          "id": "corn_2325",
+          "source": "MORAES_2026",
+          "lo_nm": 2325,
+          "hi_nm": 2325,
+          "kind": "POINT",
+          "family": "Corn lipid-associated peak",
+          "vibration": "UNKNOWN",
+          "bond": "UNKNOWN",
+          "constituent": "lipids",
+          "level": "CORN_LITERATURE_ASSOCIATION",
+          "caveat": "Reported association around 2325 nm in corn kernels; no specific vibration is established by this record.",
+          "overlap_nm": null,
+          "overlap_fraction": null,
+          "reference": {
+            "citation": "Moraes RS et al. Food Analytical Methods 19, 251 (2026).",
+            "doi": "10.1007/s12161-026-03170-0",
+            "url": "https://link.springer.com/article/10.1007/s12161-026-03170-0",
+            "basis": "Primary corn-kernel study, Fig. 11 discussion; reported approximate lipid-associated peak, not molecular specificity."
+          }
+        },
+        {
+          "id": "silage_2330",
+          "source": "PASCOA_2026",
+          "lo_nm": 2330,
+          "hi_nm": 2330,
+          "kind": "POINT",
+          "family": "Overlapping combination bands",
+          "vibration": "C–H with C–H, C–O or C–C combinations",
+          "bond": "C–H; C–O; C–C",
+          "constituent": "UNKNOWN",
+          "level": "TRANSFERRED_OTHER_MATRIX",
+          "caveat": "Possible overlapping assignments in a corn-silage mineral study; compound identity remains unknown.",
+          "overlap_nm": null,
+          "overlap_fraction": null,
+          "reference": {
+            "citation": "Páscoa RNMJ et al. Agriculture 16, 2245 (2026).",
+            "doi": "10.3390/agriculture16202245",
+            "url": "https://www.mdpi.com/2077-0472/16/20/2245",
+            "basis": "Corn-silage mineral study, table 4; approximate, literature-cited spectral assignments, transferred across matrix and task."
+          }
+        }
+      ],
+      "literature_status": "CANDIDATE_ONLY",
+      "overlapping_assignment": "MULTIPLE_CANDIDATE_ASSOCIATIONS",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1100.0,
+      "hi_nm": 1150.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.8618658622076363,
+          "sd_sample": 0.09613639419725807,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.008390578910741193,
+          "sd_sample": 0.003845016337304683,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.007625026493246147,
+          "sd_sample": 0.013597955933578425,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": -0.0062606370280748475,
+          "sd_sample": 0.009706614074690837,
+          "positive": 2,
+          "negative": 4,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.8646523157063144,
+          "abs_coefficient": 0.010390628455278071,
+          "permutation_delta_rmse": 0.00467416290193073,
+          "ablation_delta_rmse": -0.006065795884920178
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.9223708150058747,
+          "abs_coefficient": 0.008368145577839721,
+          "permutation_delta_rmse": 0.000906052321201406,
+          "ablation_delta_rmse": -0.022350933799203235
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.6927827368450046,
+          "abs_coefficient": 0.008704599346085154,
+          "permutation_delta_rmse": 0.002669765560461439,
+          "ablation_delta_rmse": 0.002405306603283225
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.8949992163818868,
+          "abs_coefficient": 0.004593529360423784,
+          "permutation_delta_rmse": 0.0032833682408938748,
+          "ablation_delta_rmse": 0.001969390334439637
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.8267252035507985,
+          "abs_coefficient": 0.003934124028302545,
+          "permutation_delta_rmse": -0.0008832080248784936,
+          "ablation_delta_rmse": -0.0008947321743837944
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.9696648857559388,
+          "abs_coefficient": 0.014352446696517883,
+          "permutation_delta_rmse": 0.035100017959867925,
+          "ablation_delta_rmse": -0.01262705724766474
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1200.0,
+      "hi_nm": 1250.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.8149229020770212,
+          "sd_sample": 0.08556537785471627,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.008881866925970962,
+          "sd_sample": 0.0043546279748700786,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.0048960496858795445,
+          "sd_sample": 0.006617264374929356,
+          "positive": 4,
+          "negative": 2,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.002681838516330637,
+          "sd_sample": 0.0032169914827292058,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.8487076111560147,
+          "abs_coefficient": 0.011839710537462076,
+          "permutation_delta_rmse": 0.005667810716753239,
+          "ablation_delta_rmse": 0.005136525050743981
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.8576045734686644,
+          "abs_coefficient": 0.009612147119631488,
+          "permutation_delta_rmse": 0.013512886385006756,
+          "ablation_delta_rmse": 0.007590376875608845
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.6665054332546009,
+          "abs_coefficient": 0.014484238573872984,
+          "permutation_delta_rmse": 0.011621001762653054,
+          "ablation_delta_rmse": -0.0009662040580588754
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.8859891659299551,
+          "abs_coefficient": 0.003690688335034181,
+          "permutation_delta_rmse": 0.0023729790010745748,
+          "ablation_delta_rmse": 0.00047957591613362327
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.8726605472428923,
+          "abs_coefficient": 0.009897716070672125,
+          "permutation_delta_rmse": -0.0021766982106367224,
+          "ablation_delta_rmse": 0.0030031768684142535
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.7580700814100003,
+          "abs_coefficient": 0.003766700919152916,
+          "permutation_delta_rmse": -0.0016216815395736356,
+          "ablation_delta_rmse": 0.0008475804451419933
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1300.0,
+      "hi_nm": 1350.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.8079000790118139,
+          "sd_sample": 0.10967064049782728,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.008062508745304925,
+          "sd_sample": 0.0027355083216539134,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.007516766899940163,
+          "sd_sample": 0.009889153595408021,
+          "positive": 4,
+          "negative": 2,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": -9.189318459222375e-05,
+          "sd_sample": 0.0014227057538764452,
+          "positive": 3,
+          "negative": 3,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.9236706247283375,
+          "abs_coefficient": 0.005499336505074249,
+          "permutation_delta_rmse": 0.024277041332457647,
+          "ablation_delta_rmse": 0.0005008907556900838
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.8824078272490878,
+          "abs_coefficient": 0.011344967012904541,
+          "permutation_delta_rmse": 0.00771711100534477,
+          "ablation_delta_rmse": 0.0015485532403006624
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.673449370405182,
+          "abs_coefficient": 0.006135112303619901,
+          "permutation_delta_rmse": -0.003987438572121644,
+          "ablation_delta_rmse": -8.57786322697035e-05
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.8051396981818749,
+          "abs_coefficient": 0.009484560834911856,
+          "permutation_delta_rmse": 0.010971988822505257,
+          "ablation_delta_rmse": 0.0006341716767952199
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.8855090383894966,
+          "abs_coefficient": 0.005280592116771566,
+          "permutation_delta_rmse": -0.00040574471064134187,
+          "ablation_delta_rmse": -0.0005368201862573363
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.6772239151169047,
+          "abs_coefficient": 0.01063048369854744,
+          "permutation_delta_rmse": 0.006527643522096288,
+          "ablation_delta_rmse": -0.002612375961812269
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1400.0,
+      "hi_nm": 1450.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.8611019572849858,
+          "sd_sample": 0.0774176901708296,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.007791650725630331,
+          "sd_sample": 0.002203734252118303,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.006153924825618864,
+          "sd_sample": 0.005728624278802385,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.0010923677361456934,
+          "sd_sample": 0.0027918079800374486,
+          "positive": 3,
+          "negative": 3,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.86535061672256,
+          "abs_coefficient": 0.007288419988551254,
+          "permutation_delta_rmse": -0.004070569658987375,
+          "ablation_delta_rmse": -0.0006730499344018426
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.9020145216253546,
+          "abs_coefficient": 0.008545036508203863,
+          "permutation_delta_rmse": 0.007901452138901947,
+          "ablation_delta_rmse": -0.0027129015500078207
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.7987127405370059,
+          "abs_coefficient": 0.006446382302071437,
+          "permutation_delta_rmse": 0.0060282011181667094,
+          "ablation_delta_rmse": 0.004438057979408494
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.8460261591121218,
+          "abs_coefficient": 0.011822100376186277,
+          "permutation_delta_rmse": 0.006334605978739774,
+          "ablation_delta_rmse": 0.002843459755290316
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.9859602078016144,
+          "abs_coefficient": 0.007065272318262104,
+          "permutation_delta_rmse": 0.013603599586937545,
+          "ablation_delta_rmse": -0.0005417659385630463
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.7685474979112582,
+          "abs_coefficient": 0.005582692860507047,
+          "permutation_delta_rmse": 0.007126259789954582,
+          "ablation_delta_rmse": 0.00320040610514806
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1500.0,
+      "hi_nm": 1550.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.8603623071374789,
+          "sd_sample": 0.10601244363936613,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.008112656376237785,
+          "sd_sample": 0.0028653794188666496,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": -6.929885950522417e-05,
+          "sd_sample": 0.004026012329055553,
+          "positive": 4,
+          "negative": 2,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": -0.0029071751260690767,
+          "sd_sample": 0.006332688504029151,
+          "positive": 2,
+          "negative": 4,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.8316094770709281,
+          "abs_coefficient": 0.006476232291933396,
+          "permutation_delta_rmse": -0.007251833663191348,
+          "ablation_delta_rmse": -0.004141264516506482
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.8749827713887137,
+          "abs_coefficient": 0.01040214314123402,
+          "permutation_delta_rmse": -0.0022446588717544144,
+          "ablation_delta_rmse": -0.0022014610009567226
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.9715145063519479,
+          "abs_coefficient": 0.012270377148159041,
+          "permutation_delta_rmse": 0.0018431353497762037,
+          "ablation_delta_rmse": -0.013892412699472584
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.9769532082997062,
+          "abs_coefficient": 0.004254509876959965,
+          "permutation_delta_rmse": 0.0013625010776782385,
+          "ablation_delta_rmse": 0.0018161398007384283
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.697034000990202,
+          "abs_coefficient": 0.007133015125421503,
+          "permutation_delta_rmse": 0.0036206734775857,
+          "ablation_delta_rmse": -0.003540331526403123
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.8100798787233755,
+          "abs_coefficient": 0.008139660673718786,
+          "permutation_delta_rmse": 0.002254389472874275,
+          "ablation_delta_rmse": 0.004516279186186023
+        }
+      ],
+      "literature": [
+        {
+          "id": "fatemi_starch_range",
+          "source": "FATEMI_2022",
+          "lo_nm": 1452,
+          "hi_nm": 1770,
+          "kind": "SPAN_ENVELOPE",
+          "family": "Corn starch predictive interval",
+          "vibration": "UNKNOWN",
+          "bond": "UNKNOWN",
+          "constituent": "starch (predictive sub-bands)",
+          "level": "CORN_PREDICTIVE_ENVELOPE",
+          "caveat": "Five selected bands lie within a broad envelope; overlap does not identify the selected bands or a chemical bond.",
+          "overlap_nm": 50.0,
+          "overlap_fraction": 1.0,
+          "reference": {
+            "citation": "Fatemi A, Singh V, Kamruzzaman M. Food Chemistry 383, 132442 (2022).",
+            "doi": "10.1016/j.foodchem.2022.132442",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35182865/",
+            "basis": "Primary corn-prediction study, abstract; reported ranges enclose selected bands and do not establish a bond assignment."
+          }
+        }
+      ],
+      "literature_status": "CANDIDATE_ONLY",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1600.0,
+      "hi_nm": 1650.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.8249731334392543,
+          "sd_sample": 0.11015593273906955,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.01267278083938668,
+          "sd_sample": 0.002772290521633622,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.03772666707286942,
+          "sd_sample": 0.020863008738265593,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.000689750874900435,
+          "sd_sample": 0.0011859554927335437,
+          "positive": 4,
+          "negative": 2,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.8705666421383522,
+          "abs_coefficient": 0.01507166620833597,
+          "permutation_delta_rmse": 0.06437850050289873,
+          "ablation_delta_rmse": -0.0001357235728659395
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.887209546688752,
+          "abs_coefficient": 0.010279169495845062,
+          "permutation_delta_rmse": 0.005903020431582732,
+          "ablation_delta_rmse": 0.00035667227679545
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.6053795621685952,
+          "abs_coefficient": 0.013387199855928336,
+          "permutation_delta_rmse": 0.047270412084166775,
+          "ablation_delta_rmse": -0.00022289875686287708
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.9013348459446726,
+          "abs_coefficient": 0.016531590999679456,
+          "permutation_delta_rmse": 0.02096328308792985,
+          "ablation_delta_rmse": 0.00019642774643176264
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.838178983769702,
+          "abs_coefficient": 0.009654903396848265,
+          "permutation_delta_rmse": 0.0424403671465345,
+          "ablation_delta_rmse": 0.0029403653083295567
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.8471692199254514,
+          "abs_coefficient": 0.011112155079682993,
+          "permutation_delta_rmse": 0.04540441918410391,
+          "ablation_delta_rmse": 0.0010036622475746576
+        }
+      ],
+      "literature": [
+        {
+          "id": "fatemi_starch_range",
+          "source": "FATEMI_2022",
+          "lo_nm": 1452,
+          "hi_nm": 1770,
+          "kind": "SPAN_ENVELOPE",
+          "family": "Corn starch predictive interval",
+          "vibration": "UNKNOWN",
+          "bond": "UNKNOWN",
+          "constituent": "starch (predictive sub-bands)",
+          "level": "CORN_PREDICTIVE_ENVELOPE",
+          "caveat": "Five selected bands lie within a broad envelope; overlap does not identify the selected bands or a chemical bond.",
+          "overlap_nm": 50.0,
+          "overlap_fraction": 1.0,
+          "reference": {
+            "citation": "Fatemi A, Singh V, Kamruzzaman M. Food Chemistry 383, 132442 (2022).",
+            "doi": "10.1016/j.foodchem.2022.132442",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35182865/",
+            "basis": "Primary corn-prediction study, abstract; reported ranges enclose selected bands and do not establish a bond assignment."
+          }
+        }
+      ],
+      "literature_status": "CANDIDATE_ONLY",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1800.0,
+      "hi_nm": 1850.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.8227186365884336,
+          "sd_sample": 0.04697046091705267,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.0073253720290920275,
+          "sd_sample": 0.003075536906782423,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.004544767227709822,
+          "sd_sample": 0.011065998636827985,
+          "positive": 3,
+          "negative": 3,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.00039052153699772305,
+          "sd_sample": 0.0020292704700782148,
+          "positive": 4,
+          "negative": 2,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.890794453784338,
+          "abs_coefficient": 0.006903022625672677,
+          "permutation_delta_rmse": 0.02208364895186369,
+          "ablation_delta_rmse": 0.003527580011901399
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.769389886433357,
+          "abs_coefficient": 0.0031508116966147918,
+          "permutation_delta_rmse": -0.003146878267430716,
+          "ablation_delta_rmse": -0.001229665342449851
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.7705426252966862,
+          "abs_coefficient": 0.011179987032190229,
+          "permutation_delta_rmse": -0.002865713653947134,
+          "ablation_delta_rmse": -0.0023597986809413274
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.8492698404060369,
+          "abs_coefficient": 0.004571589682420763,
+          "permutation_delta_rmse": 0.0023538606147485647,
+          "ablation_delta_rmse": 0.0006176831044650347
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.8223962865844562,
+          "abs_coefficient": 0.009827284506928666,
+          "permutation_delta_rmse": -0.005215644548309535,
+          "ablation_delta_rmse": 0.0008673847784177319
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.8339187270257274,
+          "abs_coefficient": 0.00831953663072504,
+          "permutation_delta_rmse": 0.014059330269334064,
+          "ablation_delta_rmse": 0.0009199453505933514
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 1900.0,
+      "hi_nm": 1950.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.9406828975953616,
+          "sd_sample": 0.1167012858940984,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.00870252376500446,
+          "sd_sample": 0.004280374531025194,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.007080878984323249,
+          "sd_sample": 0.006693674925452971,
+          "positive": 5,
+          "negative": 1,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": -0.000617123663992193,
+          "sd_sample": 0.0016322472154019511,
+          "positive": 2,
+          "negative": 4,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.935875670857651,
+          "abs_coefficient": 0.010937912334074809,
+          "permutation_delta_rmse": 0.015181915298087373,
+          "ablation_delta_rmse": -0.00237608312470404
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 1.132079184115666,
+          "abs_coefficient": 0.013628165480359528,
+          "permutation_delta_rmse": 0.013717144455875668,
+          "ablation_delta_rmse": 0.0015920149928367044
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.7658701502021462,
+          "abs_coefficient": 0.006863680982022202,
+          "permutation_delta_rmse": 0.007269646204475381,
+          "ablation_delta_rmse": -0.000795222168607182
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.9504592859836094,
+          "abs_coefficient": 0.0119623894530358,
+          "permutation_delta_rmse": 0.007176265656539225,
+          "ablation_delta_rmse": -0.0005842240053554118
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.9132787264304627,
+          "abs_coefficient": 0.006811000942764204,
+          "permutation_delta_rmse": -0.0012937974216753376,
+          "ablation_delta_rmse": -0.002392514775586038
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.9465343679826339,
+          "abs_coefficient": 0.002011993397770212,
+          "permutation_delta_rmse": 0.0004340997126371871,
+          "ablation_delta_rmse": 0.0008532870974628098
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 2000.0,
+      "hi_nm": 2050.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.7857142814947229,
+          "sd_sample": 0.16079222091057588,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.006872392396775697,
+          "sd_sample": 0.0029203280698501745,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.003684345082518391,
+          "sd_sample": 0.006908736539490669,
+          "positive": 3,
+          "negative": 3,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.001624263504315663,
+          "sd_sample": 0.0018956674092209871,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.8376774641637398,
+          "abs_coefficient": 0.008260656525025223,
+          "permutation_delta_rmse": -0.003236843927901025,
+          "ablation_delta_rmse": 0.002231830582456601
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.9444468127712649,
+          "abs_coefficient": 0.0042091333909615464,
+          "permutation_delta_rmse": 0.003048583339319022,
+          "ablation_delta_rmse": 0.005199985787403813
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.5690131252228113,
+          "abs_coefficient": 0.007402468629874541,
+          "permutation_delta_rmse": -7.414381848631843e-05,
+          "ablation_delta_rmse": 0.0009388566976212404
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.9236937132706579,
+          "abs_coefficient": 0.011790175803448513,
+          "permutation_delta_rmse": 0.015914407261750675,
+          "ablation_delta_rmse": 0.0002976237945201757
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.6042538677077671,
+          "abs_coefficient": 0.004311945381793491,
+          "permutation_delta_rmse": -0.0003942384451836728,
+          "ablation_delta_rmse": 0.0002025290979553035
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.8352007058320967,
+          "abs_coefficient": 0.005259974649550866,
+          "permutation_delta_rmse": 0.006848306085611665,
+          "ablation_delta_rmse": 0.0008747550659368442
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 2100.0,
+      "hi_nm": 2150.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.9456182849686576,
+          "sd_sample": 0.08055667550951208,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.014087188841774108,
+          "sd_sample": 0.006111314961351741,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.01368458038189641,
+          "sd_sample": 0.010461634171830062,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": 0.0007979433914956728,
+          "sd_sample": 0.0043373491784916155,
+          "positive": 3,
+          "negative": 3,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.9413072637834069,
+          "abs_coefficient": 0.011490219343913836,
+          "permutation_delta_rmse": 0.01570081833926696,
+          "ablation_delta_rmse": -0.0006971890732523911
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.843431554723523,
+          "abs_coefficient": 0.013578771090397172,
+          "permutation_delta_rmse": 0.00592290414437118,
+          "ablation_delta_rmse": 0.009212094799323237
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.945562662150222,
+          "abs_coefficient": 0.011108863230589829,
+          "permutation_delta_rmse": 0.01691028956382972,
+          "ablation_delta_rmse": 0.00024276156074827526
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 1.0850349046048466,
+          "abs_coefficient": 0.026260071174429203,
+          "permutation_delta_rmse": 0.031346291919399374,
+          "ablation_delta_rmse": 0.0005123513788613601
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.9608819594852664,
+          "abs_coefficient": 0.012483026515886793,
+          "permutation_delta_rmse": 0.010906242078594135,
+          "ablation_delta_rmse": -0.0012001933104795331
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.8974913650646805,
+          "abs_coefficient": 0.00960218169542781,
+          "permutation_delta_rmse": 0.0013209362459170888,
+          "ablation_delta_rmse": -0.0032821650062269114
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 2150.0,
+      "hi_nm": 2200.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.9741372507653896,
+          "sd_sample": 0.07997741229162815,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.011965777280048941,
+          "sd_sample": 0.0018369810675851674,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.018177202504854613,
+          "sd_sample": 0.011028463991102034,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": -0.0012079534998289884,
+          "sd_sample": 0.0013384254605514152,
+          "positive": 1,
+          "negative": 5,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 1.0083504267451429,
+          "abs_coefficient": 0.012547583830998976,
+          "permutation_delta_rmse": 0.02596628379461653,
+          "ablation_delta_rmse": -0.0009850190039973894
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 1.011140489576551,
+          "abs_coefficient": 0.013668797957344813,
+          "permutation_delta_rmse": 0.028797713117085243,
+          "ablation_delta_rmse": -0.0006723415605703054
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.8970339120829702,
+          "abs_coefficient": 0.01120137194068312,
+          "permutation_delta_rmse": 0.009359997898579239,
+          "ablation_delta_rmse": 0.000579472948732826
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 1.0181270224936858,
+          "abs_coefficient": 0.014317131033805526,
+          "permutation_delta_rmse": 0.022977271090804753,
+          "ablation_delta_rmse": -0.0007498635491255956
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 1.0571549527663129,
+          "abs_coefficient": 0.01014217394495327,
+          "permutation_delta_rmse": 0.02171211868663271,
+          "ablation_delta_rmse": -0.003303026719926855
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.8530167009276747,
+          "abs_coefficient": 0.00991760497250794,
+          "permutation_delta_rmse": 0.0002498304414092059,
+          "ablation_delta_rmse": -0.0021169431140866113
+        }
+      ],
+      "literature": [
+        {
+          "id": "fatemi_oil_range",
+          "source": "FATEMI_2022",
+          "lo_nm": 2176,
+          "hi_nm": 2304,
+          "kind": "SPAN_ENVELOPE",
+          "family": "Corn oil predictive interval",
+          "vibration": "UNKNOWN",
+          "bond": "UNKNOWN",
+          "constituent": "oil (predictive sub-bands)",
+          "level": "CORN_PREDICTIVE_ENVELOPE",
+          "caveat": "Six selected bands lie within a broad envelope; the entire envelope is not proven informative or chemically assigned.",
+          "overlap_nm": 24.0,
+          "overlap_fraction": 0.48,
+          "reference": {
+            "citation": "Fatemi A, Singh V, Kamruzzaman M. Food Chemistry 383, 132442 (2022).",
+            "doi": "10.1016/j.foodchem.2022.132442",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35182865/",
+            "basis": "Primary corn-prediction study, abstract; reported ranges enclose selected bands and do not establish a bond assignment."
+          }
+        }
+      ],
+      "literature_status": "CANDIDATE_ONLY",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    },
+    {
+      "lo_nm": 2400.0,
+      "hi_nm": 2450.0,
+      "metrics": {
+        "vip": {
+          "mean": 0.7866072172266853,
+          "sd_sample": 0.04317882131676953,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "abs_coefficient": {
+          "mean": 0.006232890080013891,
+          "sd_sample": 0.0032852090390878275,
+          "positive": 6,
+          "negative": 0,
+          "zero": 0,
+          "n": 6
+        },
+        "permutation_delta_rmse": {
+          "mean": 0.007328015649938315,
+          "sd_sample": 0.019091660034992772,
+          "positive": 2,
+          "negative": 4,
+          "zero": 0,
+          "n": 6
+        },
+        "ablation_delta_rmse": {
+          "mean": -0.0001435374851304685,
+          "sd_sample": 0.0005682525307562145,
+          "positive": 2,
+          "negative": 4,
+          "zero": 0,
+          "n": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "inner": 0,
+          "vip": 0.8235953303927795,
+          "abs_coefficient": 0.003703540700445212,
+          "permutation_delta_rmse": -0.0003255620413842454,
+          "ablation_delta_rmse": 0.00014776737722653477
+        },
+        {
+          "fold": 1,
+          "inner": 1,
+          "vip": 0.7646443186421953,
+          "abs_coefficient": 0.008448380983508443,
+          "permutation_delta_rmse": -0.0005356605245231489,
+          "ablation_delta_rmse": 0.0007677921653010955
+        },
+        {
+          "fold": 1,
+          "inner": 2,
+          "vip": 0.7301337315404507,
+          "abs_coefficient": 0.006585915053100725,
+          "permutation_delta_rmse": -0.00036033522414796596,
+          "ablation_delta_rmse": -0.00046179590731963704
+        },
+        {
+          "fold": 2,
+          "inner": 0,
+          "vip": 0.8199169897194192,
+          "abs_coefficient": 0.01154371332106862,
+          "permutation_delta_rmse": 0.04626521052556702,
+          "ablation_delta_rmse": -0.0009106000084953478
+        },
+        {
+          "fold": 2,
+          "inner": 1,
+          "vip": 0.8302974869183342,
+          "abs_coefficient": 0.003648224323305117,
+          "permutation_delta_rmse": -0.00177983657429533,
+          "ablation_delta_rmse": -0.0002383872541992238
+        },
+        {
+          "fold": 2,
+          "inner": 2,
+          "vip": 0.7510554461469329,
+          "abs_coefficient": 0.0034675660986552307,
+          "permutation_delta_rmse": 0.0007042777384135577,
+          "ablation_delta_rmse": -0.00016600128329623265
+        }
+      ],
+      "literature": [],
+      "literature_status": "UNKNOWN",
+      "overlapping_assignment": "NOT_ESTABLISHED",
+      "model_evidence": "EXPLORATORY_INNER_CV",
+      "concentration_prediction": "NOT_PROVIDED"
+    }
+  ],
+  "method_limit": "Paired deletion refits remove transformed features after full-spectrum SG1_SNV; permutation perturbs transformed validation features and can be out of distribution. Six inner fits are dependent. Model association is not causality or chemical identification.",
+  "no_new_fits": true,
+  "no_llm_calls": true
+}

@@ -1,0 +1,6 @@
+﻿Slot,Category,Method,model_id,Olives_Valid,Olives_Expected,Olives_Coverage,Cordoba_Valid,Cordoba_Expected,Cordoba_Coverage,Total_tokens
+DeepSeek_Flash,LLM,DeepSeek_Flash,deepseek/deepseek-flash,552,552,1.0,1404,1404,1.0,2242383
+Hy4_Flash,LLM,Hy4_Flash,hy4-flash,552,552,1.0,1404,1404,1.0,2272092
+Step_5_Preview,LLM,Step_5_Preview,step-5-preview,552,552,1.0,1404,1404,1.0,2307003
+MiMo_V2_6_Flash,LLM,MiMo_V2_6_Flash,mimo-v2.6-flash,552,552,1.0,1404,1404,1.0,2994135
+Kimi_K2_6,LLM,Kimi_K2_6,kimi-k2.6,552,552,1.0,1404,1404,1.0,3182106

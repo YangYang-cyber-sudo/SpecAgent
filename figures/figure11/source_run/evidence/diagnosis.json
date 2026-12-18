@@ -1,0 +1,36 @@
+{
+ "schema": "FIGURE7_DIAGNOSIS_EXPORT_V2",
+ "source": "TOOL_CALL diagnose inside single_6d6335cd377a44e7a1eb7358e750cf7f/TRACE (RESULT.json trace)",
+ "sub_run_id": "single_6d6335cd377a44e7a1eb7358e750cf7f",
+ "diagnose_tool_result": {
+  "channels": 700,
+  "missing": 0,
+  "nonfinite_or_nonnumeric": 0,
+  "axis_unit_declared": "nm",
+  "representation_declared": "UNKNOWN",
+  "physical_representation": "UNKNOWN_AS_STORED",
+  "input_sha256": "EE8980888151E276AC9B2F0ABAD606974FC8A3BEEF6C1289E35A44F13BF3BCC0",
+  "scope": "RESEARCH_ONLY_NOT_VALIDATED",
+  "status": "PASS_STRUCTURAL",
+  "sample_id": "CORN_P10",
+  "instrument": "M5",
+  "axis_start": 1100,
+  "axis_end": 2498,
+  "axis_step": 2,
+  "source_evidence": {
+   "sample_id": "CORN_P10",
+   "raw_row": 9,
+   "spectra_sha256": "80F863A26CFFE4B91F77BB7233E953338DFF99199AD33ED0878D9FF808BCB338",
+   "evidence": "FROZEN_CARGILL_M5_HISTORICAL_MANIFEST",
+   "scope": "RETROSPECTIVE_NOT_INDEPENDENT"
+  }
+ },
+ "extraction": "verbatim from the stored trace; nothing added, nothing recomputed",
+ "execution": {
+  "auto_executed": true,
+  "executed_by": "SERVICE_ORCHESTRATION_LAYER",
+  "after_finish": true,
+  "llm_initiated": false,
+  "statement": "the LLM never emitted a diagnose action; the orchestration layer ran the tool after the model chose finish, and the trace marks auto_executed=true"
+ }
+}

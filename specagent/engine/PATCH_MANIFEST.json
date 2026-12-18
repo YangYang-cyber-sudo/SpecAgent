@@ -1,0 +1,45 @@
+{
+  "base_zip": "SPECAGENT_V283_COMBINATION_SEARCH_FIX_V1.zip",
+  "base_sha256": "18C8AB2824642C313CF3CCAB18F70DED47E957F34B1C0A4B0E05E22162F19287",
+  "diagnostic_zip_sha256": "CEA90FF990869617A71F066EF4C05512CD5C445AEA4FCA5C9161DAE58730BEC5",
+  "source_changes": [
+    {
+      "path": "study_runtime/v24_models.py",
+      "before_sha256": "87CB75EA3DCD7987DB0CC819E813401E1502B36BCB208372C6BAD124872D3AA5",
+      "after_sha256": "C63400F50704B5C017217E75F804286436F7C26CB272C69A7079020D8D55D585"
+    },
+    {
+      "path": "study_runtime/v24_refit.py",
+      "before_sha256": "04C4E2370F30AB73B10503E54AD35F46B86FCD1125AA9ADA0AC61397514A9406",
+      "after_sha256": "8F434DA1A80AC2E3897FD258D61926D89C8E95EDA1B48147FF28D5B68E3C6A4B"
+    },
+    {
+      "path": "tools/validate_inv_rank.py",
+      "before_sha256": null,
+      "after_sha256": "95C26DCECF416BB99BDC33B013600093C1DF3B92939D2C98E6601D42592B576E"
+    },
+    {
+      "path": "tests/test_inv_rank.py",
+      "before_sha256": null,
+      "after_sha256": "08C9A8D1402DCC1427B06EDEE53B44D1F66C81B1219FD95064F68C436CB7E987"
+    },
+    {
+      "path": "tests/fixtures/v283_v24_models.py",
+      "before_sha256": null,
+      "after_sha256": "87CB75EA3DCD7987DB0CC819E813401E1502B36BCB208372C6BAD124872D3AA5"
+    }
+  ],
+  "runtime_changes_only": [
+    "study_runtime/v24_models.py",
+    "study_runtime/v24_refit.py"
+  ],
+  "old_release_modified": false,
+  "old_results_modified": false,
+  "per_file_summary": {
+    "study_runtime/v24_models.py": "Derive rank cap from frozen inner train-group counts; apply per-fit; require complete rank-bound evidence before refit; record actual rank and policy identity.",
+    "study_runtime/v24_refit.py": "Verify rank identity before deployment; record validated, available and deployed rank.",
+    "tools/validate_inv_rank.py": "Read-only original-source/config/OOF binding; optional exactly one fixed candidate/three training-only fits, no final refit or query.",
+    "tests/test_inv_rank.py": "Ten directed synthetic numeric and production-interface tests.",
+    "tests/fixtures/v283_v24_models.py": "Exact original source reference, used only by synthetic equivalence tests, never by production."
+  }
+}

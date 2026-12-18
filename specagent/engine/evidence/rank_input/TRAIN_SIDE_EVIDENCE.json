@@ -1,0 +1,209 @@
+{
+  "SOBOL_ONLY_V21": {
+    "source_run": "extensions\\autonomous_study_v2_2_datasets\\runs\\strict_melamine_outer0_sobol_only_v21",
+    "candidate_folder": "candidate_005",
+    "candidate": {
+      "model": "PLSR",
+      "preprocessing": "SNV",
+      "sg": null,
+      "feature": {
+        "kind": "NONE"
+      },
+      "params": {
+        "n_components": 14
+      },
+      "candidate_id": "352D0CCBDDFBF22100A4CABC8F720500965F08F68C35345056178E21DED732CD"
+    },
+    "inner_pooled": {
+      "n": 7655,
+      "RMSE": 2.5416714709591925,
+      "MAE": 1.7712216384356534,
+      "R2": 0.9751124225833828,
+      "BIAS": -0.3819189991242193
+    },
+    "per_recipe": {
+      "R562": {
+        "n": 3032,
+        "RMSE": 2.269710762576395,
+        "MAE": 1.7086796321241136,
+        "R2": 0.9811934725882453,
+        "BIAS": 1.0737151580876603
+      },
+      "R568": {
+        "n": 733,
+        "RMSE": 2.089171173859316,
+        "MAE": 1.646208680211055,
+        "R2": 0.9827853338655819,
+        "BIAS": -0.8780520281462538
+      },
+      "R861": {
+        "n": 3890,
+        "RMSE": 2.8062145777329692,
+        "MAE": 1.8435254588765841,
+        "R2": 0.9684246190223903,
+        "BIAS": -1.4230031262176044
+      }
+    },
+    "per_recipe_rmse_sd": 0.37295713109560963,
+    "worst_recipe_rmse": 2.8062145777329692,
+    "bias_range": 2.4967182843052647,
+    "fit_episodes": 3,
+    "wall_seconds": 2.5
+  },
+  "BO_ONLY_V2": {
+    "source_run": "extensions\\autonomous_study_v2_2_datasets\\runs\\strict_melamine_outer0_bo_only_v2",
+    "candidate_folder": "candidate_021",
+    "candidate": {
+      "model": "KRR_RBF",
+      "preprocessing": "SNV",
+      "sg": null,
+      "feature": {
+        "kind": "PCA",
+        "n_components": 32
+      },
+      "params": {
+        "alpha": 0.0002538396067037041,
+        "gamma_factor": 0.004603399806061978
+      },
+      "candidate_id": "60297C668161181DCE7B43EC39FA58D0DC8F8EF8D5BD9553D2A8D9363A8B6249"
+    },
+    "inner_pooled": {
+      "n": 7655,
+      "RMSE": 2.6030626673973867,
+      "MAE": 1.7179853255838142,
+      "R2": 0.9738956404342204,
+      "BIAS": 0.07574406867445538
+    },
+    "per_recipe": {
+      "R562": {
+        "n": 3032,
+        "RMSE": 2.2670711192785884,
+        "MAE": 1.6803258480575436,
+        "R2": 0.9812371906320236,
+        "BIAS": 1.154138772982116
+      },
+      "R568": {
+        "n": 733,
+        "RMSE": 1.7337873047514452,
+        "MAE": 1.3165081187689383,
+        "R2": 0.9881438907699397,
+        "BIAS": -0.7181515080020497
+      },
+      "R861": {
+        "n": 3890,
+        "RMSE": 2.9600194058541835,
+        "MAE": 1.8229895231300752,
+        "R2": 0.9648685590506665,
+        "BIAS": -0.6151986783067654
+      }
+    },
+    "per_recipe_rmse_sd": 0.6148460675214448,
+    "worst_recipe_rmse": 2.9600194058541835,
+    "bias_range": 1.8722902809841657,
+    "fit_episodes": 3,
+    "wall_seconds": 13.125
+  },
+  "RULE_BO_V2": {
+    "source_run": "extensions\\autonomous_study_v2_2_datasets\\runs\\strict_melamine_outer0_rule_bo_v2",
+    "candidate_folder": "candidate_012",
+    "candidate": {
+      "model": "KRR_RBF",
+      "preprocessing": "RAW",
+      "sg": null,
+      "feature": {
+        "kind": "NONE"
+      },
+      "params": {
+        "alpha": 0.00022253037767660378,
+        "gamma_factor": 0.22999483372211005
+      },
+      "candidate_id": "8B3B4D7CA041305184BB41BDCA7B2664AA01C9EA41FCC3C69140A042DF173C95"
+    },
+    "inner_pooled": {
+      "n": 7655,
+      "RMSE": 5.04035955484235,
+      "MAE": 3.560576359966701,
+      "R2": 0.9021261140819327,
+      "BIAS": -1.7009081714920984
+    },
+    "per_recipe": {
+      "R562": {
+        "n": 3032,
+        "RMSE": 2.4939094420561423,
+        "MAE": 1.8882726694731715,
+        "R2": 0.9772946115523862,
+        "BIAS": 1.356306834867177
+      },
+      "R568": {
+        "n": 733,
+        "RMSE": 2.1752141856236147,
+        "MAE": 1.7126424142454835,
+        "R2": 0.9813381536993568,
+        "BIAS": -1.0286941071933493
+      },
+      "R861": {
+        "n": 3890,
+        "RMSE": 6.652424464603265,
+        "MAE": 5.212237123923009,
+        "R2": 0.8225537807065306,
+        "BIAS": -4.210473417870583
+      }
+    },
+    "per_recipe_rmse_sd": 2.498006730089137,
+    "worst_recipe_rmse": 6.652424464603265,
+    "bias_range": 5.56678025273776,
+    "fit_episodes": 3,
+    "wall_seconds": 12.45299999974668
+  },
+  "AGENT_V283": {
+    "source_run": "autonomous_study_v2_8_3_search_v1/runs/mel_f0_comb_002",
+    "candidate_folder": "candidate_014",
+    "candidate": {
+      "model": "INV_PLSR",
+      "preprocessing": "MSC_CENTERED_V1",
+      "sg": null,
+      "feature": {
+        "kind": "NONE"
+      },
+      "params": {
+        "n_components": 12,
+        "domain_shrinkage": 0.5811216611415148
+      },
+      "candidate_id": "846939AD5EA47084FDEC5AFA186195570EFBBAFCF2CFE3C1BB1A50EF6BCCF10D"
+    },
+    "inner_pooled": {
+      "n": 7655,
+      "RMSE": 2.2492399455802734,
+      "MAE": 1.5843859134255993,
+      "R2": 0.9805098414906399,
+      "BIAS": -0.015452093451119572
+    },
+    "per_recipe": {
+      "R562": {
+        "n": 3032,
+        "RMSE": 2.270246035389611,
+        "MAE": 1.657878384546984,
+        "R2": 0.9811846011408153,
+        "BIAS": 0.02767624995570602
+      },
+      "R568": {
+        "n": 733,
+        "RMSE": 2.143624920435321,
+        "MAE": 1.6707934396678885,
+        "R2": 0.9818762464033022,
+        "BIAS": 0.12183293783223126
+      },
+      "R861": {
+        "n": 3890,
+        "RMSE": 2.2522226406066874,
+        "MAE": 1.5108214174935588,
+        "R2": 0.9796610051466603,
+        "BIAS": -0.07493668603214561
+      }
+    },
+    "per_recipe_rmse_sd": 0.06849721933308331,
+    "worst_recipe_rmse": 2.270246035389611,
+    "bias_range": 0.19676962386437685,
+    "fit_episodes": 3
+  }
+}

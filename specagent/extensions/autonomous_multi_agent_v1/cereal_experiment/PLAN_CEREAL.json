@@ -1,0 +1,17 @@
+{
+  "schema": "CORDOBA_CEREAL_SAME_DOMAIN_PLAN_V1",
+  "status": "REVIEW_REQUIRED_NOT_RUN",
+  "dataset": "sensAIfood University of Cordoba v2",
+  "original_archive_sha256": "c8a09b704a8903af0f73822310d153ea8138e0ac70cdf5eef538bc930bd570fd",
+  "samples": 468,
+  "features": "700 spectral columns 1100 through 2498 nm at 2 nm",
+  "preprocessing": ["RAW", "SNV", "SG1(window=11, polyorder=3, delta=2)"],
+  "models": {"LOGISTIC": {"C": [0.1, 1, 10]}, "LDA": {"solver": "lsqr", "shrinkage": "auto"}, "SVM_RBF": {"C": [0.1, 1, 10], "gamma": "scale", "probability": false}},
+  "outer": {"folds": 5, "repeats": 5, "seed_by_repeat": "42 + repeat", "grouping": "connected near-duplicate components", "stratified": true},
+  "inner": {"folds": 3, "seed_by_outer_index": "123 + outer_index", "grouping": "same components", "selection": "balanced_accuracy"},
+  "final_selection": "full-development group CV, seed 923, balanced_accuracy",
+  "maximum_fits_without_retry": {"outer_nested": 1650, "descriptive_learning_curves": 150, "final_search_and_refit": 64, "total": 1864},
+  "domain": "SAME_DOMAIN_RESEARCH_PREVIEW_NOT_CROSS_SOURCE",
+  "source_file_is_feature": false,
+  "formal_external_validation": false
+}

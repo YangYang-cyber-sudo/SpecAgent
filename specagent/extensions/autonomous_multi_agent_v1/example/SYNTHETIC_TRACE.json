@@ -1,0 +1,58 @@
+{
+  "label": "SYNTHETIC_TEST_ONLY; MOCK LLM; NOT REAL EXPERIMENT",
+  "roles": [
+    {
+      "role": "DIAGNOSTICIAN",
+      "result": {
+        "status": "PASS_DESCRIPTIVE",
+        "n_samples": 1,
+        "channels": 3,
+        "axis_unit": "nm",
+        "axis_binding": "UNVERIFIED",
+        "chemical_identity": "UNKNOWN",
+        "spectral_representation": "USER_DECLARED_NOT_IDENTIFIED"
+      }
+    },
+    {
+      "role": "CRITIC",
+      "result": {
+        "action": "RETRY_OPTION",
+        "issues": [
+          "PAIRED_FOLD_DIRECTION_CONFLICT"
+        ],
+        "model_validation": "INNER_ONLY",
+        "quantitative_deployment": "REQUIRES_REVIEWED_MODEL_AND_INDEPENDENT_EVIDENCE",
+        "independent_test": "NOT_EVALUATED",
+        "chemistry": "HYPOTHESES_NOT_IDENTIFICATION"
+      }
+    },
+    {
+      "role": "ORCHESTRATOR",
+      "result": {
+        "allowed_actions": [
+          "TEST",
+          "STOP"
+        ],
+        "model_options": [
+          "SYNTHETIC_CANDIDATE"
+        ],
+        "model_parameters": {},
+        "policy": "SYNTHETIC ONLY Logical roles: orchestrator plans; diagnostician identifies supported tasks; preprocessor and modeler choose only listed tools; independent Python critic checks receipts; reporter distinguishes hypotheses from measurements. Use critic feedback and revise or stop. Do not infer this sample's chemical identity or concentration from a historical band reference.",
+        "independent_critic_feedback": {
+          "action": "RETRY_OPTION",
+          "issues": [
+            "PAIRED_FOLD_DIRECTION_CONFLICT"
+          ],
+          "model_validation": "INNER_ONLY",
+          "quantitative_deployment": "REQUIRES_REVIEWED_MODEL_AND_INDEPENDENT_EVIDENCE",
+          "independent_test": "NOT_EVALUATED",
+          "chemistry": "HYPOTHESES_NOT_IDENTIFICATION"
+        },
+        "request_id": "D0E63E3CFCA0BF1674CBD095A2E069C5172397B2FA714CEB701EB09ADB0A85DC",
+        "request_sha256": "45ACF470CFFF59FFBA1E7D8DB56F6DC057F7467767BC2620AF51DF2941D73AB2"
+      }
+    }
+  ],
+  "real_llm_calls": 0,
+  "new_real_fits": 0
+}

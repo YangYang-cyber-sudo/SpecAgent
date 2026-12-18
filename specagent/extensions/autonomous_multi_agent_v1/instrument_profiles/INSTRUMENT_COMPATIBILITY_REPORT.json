@@ -1,0 +1,7 @@
+{
+  "schema": "INSTRUMENT_COMPATIBILITY_REPORT_V1",
+  "status": "BLOCKED",
+  "known": ["M5", "700 channels", "1100-2498 nm at 2 nm intervals"],
+  "unverified": ["manufacturer", "serial number", "acquisition method", "spectral representation", "signal unit", "reference correction", "export convention", "preprocessing"],
+  "warning": "User declarations and spectral similarity do not verify the model training input representation."
+}

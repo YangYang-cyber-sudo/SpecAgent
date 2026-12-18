@@ -1,0 +1,39 @@
+﻿Dataset,Target,Arm,Fold,Provider_calls,Provider_seconds,Wall_seconds,Source,Note
+Gasoline,Octane,FULL,seed42_outer0,7,134.452,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed42_outer1,5,114.765,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed42_outer2,3,73.765,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed43_outer0,2,40.625,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed43_outer1,2,52.375,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed43_outer2,2,46.391,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed44_outer0,2,67.672,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed44_outer1,2,60.672,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Gasoline,Octane,FULL,seed44_outer2,2,54.14,,SPECAGENT_GASOLINE_FIVE_ARM_FINAL/LEDGERS/PROVIDER_LEDGER_ALL.jsonl,per-fold sum of provider latency_s; 9/9 folds complete
+Tecator,Fat,FULL,r1f1,2,18.36,23.026,"TECATOR_FAT_PROTEIN_WATER_CAMPAIGN/fat/FULL/{provider.jsonl,ledger.sqlite}",only fat/r1f1 executed; protein/water ledgers empty
+Tecator,Protein,FULL,,0,,,TECATOR_FAT_PROTEIN_WATER_CAMPAIGN/protein/FULL/ledger.sqlite,MISSING: empty ledger (campaign not executed for this target)
+Tecator,Water,FULL,,0,,,TECATOR_FAT_PROTEIN_WATER_CAMPAIGN/water/FULL/ledger.sqlite,MISSING: empty ledger (campaign not executed for this target)
+NIR Shootout,Hardness,V4.3 performance,1,,,0.191,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=6; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Hardness,V4.3 performance,2,,,0.189,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=6; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Hardness,V4.3 performance,3,,,0.188,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=6; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Hardness,V4.3 performance,4,,,0.187,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=6; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Hardness,V4.3 performance,5,,,0.189,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=6; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Weight,V4.3 performance,1,,,0.566,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=10; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Weight,V4.3 performance,2,,,0.579,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=10; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Weight,V4.3 performance,3,,,0.564,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=10; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Weight,V4.3 performance,4,,,0.561,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=10; from FIT_START/FIT_END epoch timestamps
+NIR Shootout,Weight,V4.3 performance,5,,,0.565,NIR_SHOOTOUT_V4_3_PERFORMANCE/runs/FIT_LEDGER.csv,fits=10; from FIT_START/FIT_END epoch timestamps
+tecator_fat,Fat,FULL,fold1,,,28.891,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.8165225012726683
+tecator_fat,Fat,FULL,fold2,,,31.439,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.8706125901061202
+tecator_fat,Fat,FULL,fold3,,,28.028,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=1.0170039867052427
+tecator_fat,Fat,FULL,fold4,,,76.757,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.8065052719114691
+tecator_fat,Fat,FULL,fold5,,,83.677,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=1.9092852286526383
+tecator_water,Water,FULL,fold1,,,42.243,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=1.4167520308008792
+tecator_water,Water,FULL,fold2,,,72.711,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=1.4614044439230074
+tecator_water,Water,FULL,fold3,,,38.623,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=1.1766211169364633
+tecator_water,Water,FULL,fold4,,,65.095,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=1.1186945517761768
+tecator_water,Water,FULL,fold5,,,50.437,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=1.2265609489597922
+tecator_protein,Protein,FULL,fold1,,,117.89,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.49115150916607925
+tecator_protein,Protein,FULL,fold2,,,42.969,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.7581175043900209
+tecator_protein,Protein,FULL,fold3,,,37.49,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.5806835717902668
+tecator_protein,Protein,FULL,fold4,,,53.837,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.7360370446716592
+tecator_protein,Protein,FULL,fold5,,,57.555,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=0.8163322009796702
+shootout_assay,Assay,FULL,official,,,44.354,specagent_tecator_shootout_5fold_outputs/SpecAgent_Tecator_Shootout_5fold_timing.csv,NEW 5-fold run: RMSE=4.599647574205149

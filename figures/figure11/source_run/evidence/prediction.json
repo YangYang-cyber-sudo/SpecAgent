@@ -1,0 +1,15 @@
+{
+ "schema": "FIGURE7_PREDICTION_EXPORT_V1",
+ "sub_run_id": "m5_0ae4d25fedaf4f118b2030173bfadeae",
+ "model_output_source_native": 10.116029164375304,
+ "unit": "UNKNOWN_NOT_INDEPENDENTLY_VERIFIED",
+ "basis": "DRY_BASIS_USER_DECLARED_NOT_VERIFIED",
+ "representation": "UNKNOWN_AS_STORED",
+ "scope": "RETROSPECTIVE_NOT_INDEPENDENT",
+ "in_training_set": false,
+ "model_predict_called": true,
+ "model_sha256": "FB1E0FDE970BBEFDC2A8C4AB4148F82E1864237C8387FEEBFC3162EC3859A411",
+ "ood": "DEVELOPMENT_DISTRIBUTION_SCREEN_PASS",
+ "status": "RESEARCH_PREVIEW_UNVALIDATED",
+ "convention": "10.116 is the source-native model output; unit and basis are NOT independently verified"
+}

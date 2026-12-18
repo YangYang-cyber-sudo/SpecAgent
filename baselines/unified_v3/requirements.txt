@@ -1,0 +1,8 @@
+# Python >= 3.9 (tested locally on 3.9.23)
+numpy>=1.21
+scipy>=1.7
+scikit-learn>=1.0      # tested 1.6.1
+pandas>=1.3
+torch>=2.0             # DL only; CUDA build recommended (tested 2.6.0+cu124)
+pyyaml>=5.4            # optional: a built-in fallback parser reads llm_endpoints.yaml without it
+# openpyxl is NOT required (a built-in .xlsx reader is used for USDA_61815136.xlsx)

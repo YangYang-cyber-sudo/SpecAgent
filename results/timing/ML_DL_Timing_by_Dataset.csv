@@ -1,0 +1,14 @@
+﻿Block,Dataset,N_fits,Total_seconds,ML_seconds,DL_seconds,Methods,Valid_for_paper
+A,coffee_barley,10,164.912,144.502,20.41,10,YES
+A,cordoba_wheat_moisture,250,2166.386,1885.898,280.488,10,NO
+A,cordoba_wheat_protein,250,2421.649,2035.41,386.239,10,NO
+A,corn_m5_moisture,150,772.421,670.543,101.878,10,YES
+A,corn_mp5_protein,150,757.778,663.855,93.923,10,YES
+A,corn_mp6_protein,150,762.573,648.723,113.85,10,YES
+A,gasoline_octane,90,224.436,177.492,46.944,10,YES
+A,shootout_assay,10,186.159,135.892,50.267,10,YES
+A,tecator_fat,150,970.487,427.377,543.11,10,YES
+A,tecator_protein,150,924.337,450.06,474.277,10,YES
+A,tecator_water,150,995.079,419.149,575.93,10,YES
+B,cordoba_grain,250,3697.156,2182.237,1514.919,10,YES
+B,olives_cultivar,10,188.374,153.404,34.97,10,YES

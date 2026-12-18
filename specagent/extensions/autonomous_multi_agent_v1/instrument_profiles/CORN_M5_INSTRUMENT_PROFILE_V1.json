@@ -1,0 +1,16 @@
+{
+  "schema": "CORN_M5_INSTRUMENT_PROFILE_V1",
+  "manufacturer": "UNKNOWN",
+  "instrument_model": "M5",
+  "serial_number": "UNKNOWN",
+  "acquisition_method": "UNKNOWN",
+  "wavelength_axis_nm": {"start": 1100, "end": 2498, "step": 2, "channels": 700},
+  "spectral_representation": "UNKNOWN",
+  "signal_unit": "UNKNOWN",
+  "reference_correction": "UNKNOWN",
+  "export_convention": "UNKNOWN",
+  "existing_preprocessing": "UNKNOWN",
+  "data_provenance": "CARGILL_CORN_M5_DEVELOPMENT_RECORDS",
+  "model_sha256": "FB1E0FDE970BBEFDC2A8C4AB4148F82E1864237C8387FEEBFC3162EC3859A411",
+  "verification_status": "AXIS_DOCUMENTED_TRAINING_REPRESENTATION_UNVERIFIED"
+}

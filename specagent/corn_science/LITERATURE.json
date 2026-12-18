@@ -1,0 +1,41 @@
+{
+  "schema": "CORN_REVIEWED_LITERATURE_V1",
+  "checked_date": "2026-10-27",
+  "retrieval": "Frozen, source-checked local index; runtime lookup is not live internet search. No LLM-created reference is accepted.",
+  "sources": [
+    {
+      "source_id": "EVRI_CORN",
+      "url": "https://eigenvector.com/resources/data-sets/",
+      "title": "NIR of Corn Samples for Standardization Bench-marking",
+      "location": "Corn section",
+      "summary": "The supplier describes 80 corn samples measured on three instruments, spectra spanning 1100 to 2498 nm in 2 nm increments, and four reference properties. Glass standards are separate objects.",
+      "limitations": "This page does not independently verify a user upload, physical row mapping, reference dry/wet basis, or redistribution rights."
+    },
+    {
+      "source_id": "CORN_CAE_2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37346694/",
+      "doi": "10.7717/peerj-cs.1266",
+      "title": "Detection of protein, starch, oil, and moisture content of corn kernels using one-dimensional convolutional autoencoder and near-infrared spectroscopy",
+      "year": 2023,
+      "location": "Dataset description; bibliographic metadata cross-checked in PubMed",
+      "summary": "A published study uses the four-property Corn regression task. It supports task relevance, not performance equivalence to this MVP.",
+      "limitations": "No reported score is imported as a same-split comparator; this MVP does not reproduce its neural network. Publisher HTML returned 403; dataset description was cross-checked through the indexed full text."
+    },
+    {
+      "source_id": "CORN_BANDS_2026",
+      "url": "https://link.springer.com/article/10.1007/s12161-026-03170-0",
+      "doi": "10.1007/s12161-026-03170-0",
+      "title": "Emerging Non-destructive Technologies for Indirect Assessment and Prediction of Physical and Physicochemical Quality of Corn Grains as an Alternative to Physical Classification",
+      "year": 2026,
+      "location": "Spectral Interpretation; Figure 11 discussion",
+      "summary": "The authors discuss broad regions associated with water, protein, lipid and starch features in corn. These are overlapping spectral hypotheses rather than chemically selective measurements.",
+      "limitations": "Different study, sensor and reference procedure; no quantitative transfer claim. Native-axis provenance is needed for coordinate-matched masking. Association and masking cannot establish a specific molecule or causality."
+    }
+  ],
+  "bands": [
+    {"band_id": "MOISTURE_OH", "target": "moisture", "intervals_nm": [[1430,1480],[1900,2000]], "source_ids": ["CORN_BANDS_2026"], "interpretation": "Broad O-H-associated hypothesis; overlap with other constituents remains possible."},
+    {"band_id": "PROTEIN_COMBINATION", "target": "protein", "intervals_nm": [[2150,2200]], "source_ids": ["CORN_BANDS_2026"], "interpretation": "Broad protein-associated combination region; not a selective protein assay."},
+    {"band_id": "OIL_CH", "target": "oil", "intervals_nm": [[2300,2350]], "source_ids": ["CORN_BANDS_2026"], "interpretation": "Lipid-associated region with overlapping C-H contributions."},
+    {"band_id": "STARCH_CH", "target": "starch", "intervals_nm": [[1150,1300]], "source_ids": ["CORN_BANDS_2026"], "interpretation": "Broad starch-related region; scattering and correlated composition can confound attribution."}
+  ]
+}

@@ -1,0 +1,40 @@
+test_bad_axis_and_missing (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_bad_prediction_and_no_sample_fake_metrics (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_chemical_unknown_and_no_relabeling (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_development_attestation_required (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_four_mode_interfaces_and_feedback (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_literature_lookup_does_not_leak_old_metrics (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_normal_corn_spectrum (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_out_of_domain_and_unverified_model (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_retry_when_fold_directions_conflict (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_same_target_models_fold_conflict (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_unreliable_and_incorrect_truth_rejected (extensions.autonomous_multi_agent_v1.test_workflow.CriticTests) ... ok
+test_all_four_modes_unlabelled_using_mock_transport (extensions.autonomous_multi_agent_v1.test_workflow.IntegrationTest) ... D:\Anacondaone\envs\myenv\lib\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+D:\Anacondaone\envs\myenv\lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+D:\Anacondaone\envs\myenv\lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+D:\Anacondaone\envs\myenv\lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In D:\Anacondaone\envs\myenv\lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In D:\Anacondaone\envs\myenv\lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+ok
+test_end_to_end_synthetic_existing_engine_mock_llm (extensions.autonomous_multi_agent_v1.test_workflow.IntegrationTest) ... ok
+test_failure_records_blocked_without_retry (extensions.autonomous_multi_agent_v1.test_workflow.IntegrationTest) ... ok
+test_native_bridge_mocked_transport_records_raw_and_binding (extensions.autonomous_multi_agent_v1.test_workflow.IntegrationTest) ... ok
+test_unknown_headless_failure_is_not_retried (extensions.autonomous_multi_agent_v1.test_workflow.IntegrationTest) ... ok
+test_four_mocked_model_loads_and_predictions (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_inner_plot_data_and_missing_other_sources (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_oil_outer_is_different_from_snv_shadow (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_raw_unreviewed_shadow_value_never_sent_to_llm (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_real_four_asset_hashes_without_loading (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_single_multi_and_constant_spectrum_diagnosis (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_stop_claims_and_700_700_false_positive (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_wrong_axis_and_review_isolation (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.FixTests) ... ok
+test_rejected_stop_feedback_enters_next_request (extensions.autonomous_multi_agent_v1.test_corn_model_critic_fix.StopFlowTest) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 11.263s
+
+OK

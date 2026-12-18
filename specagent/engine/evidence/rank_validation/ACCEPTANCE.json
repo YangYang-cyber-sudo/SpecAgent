@@ -1,0 +1,12 @@
+{
+  "code_tests": "10_PASS",
+  "local_python": "3.9.23 | packaged by conda-forge | (main, Jun  4 2025, 17:49:16) [MSC v.1929 64 bit (AMD64)]",
+  "server_Python310": "NOT_RUN",
+  "actual_artificial_estimator_invocations": 17,
+  "real_training_validation": "NOT_RUN",
+  "real_spectral_fits": 0,
+  "LLM_calls": 0,
+  "outer_holdout_label_reads": 0,
+  "preserved": "All other runtime source, vendor, BO, preprocessing, recipe selection, checkpoints and Headless byte-identical to base.",
+  "next": "At most one original selected INV_PLSR candidate/three INNER fits on DSH, no K24 or outer rerun; then freeze."
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "CORN_PRIOR_SOURCE_AUDIT_SUMMARY_V1",
+  "prior_audit_sha256": "50636C947EBA53A1166E03196076F26713DC243342B7FDAE7704F95378482EB2",
+  "source": {
+    "zip_sha256": "8A2D1A03648B6AD334CAAAFA5D8377BF945BA1477A5082C4963D705D07CCA795",
+    "mat_sha256": "E28FD4BE274A54CA57B1F2C67EF5A8BF4981F8314BCC73E4C64836FE658C46B5",
+    "zip_member": "corn.mat",
+    "information_text_sha256": "7F9171D974F82ABEFD9209949065C424FC3938F4157ACB28324B4325E976FC58",
+    "acquisition_receipt_sha256": "434354E29A64BAF33075C01B3472344190457D7FE4FC5B2696F0671AF3F9F984",
+    "official_url": "https://eigenvector.com/wp-content/uploads/2019/06/corn.mat_.zip"
+  },
+  "axis": {
+    "count": 700,
+    "start": 1100.0,
+    "stop": 2498.0,
+    "step": 2.0,
+    "origin": "NATIVE_AXISSCALE_VALUES",
+    "unit": "nm",
+    "unit_evidence": "OFFICIAL_PAGE_AND_INFORMATION_FIELD_NOT_NATIVE_UNIT_LABEL",
+    "value_sha256": "511C76B03F30CD33E3B3190DF26CF0578840EDAAD63644EBE4F6CFC95D36F96E"
+  },
+  "matrices": {
+    "m5spec": [
+      80,
+      700
+    ],
+    "mp5spec": [
+      80,
+      700
+    ],
+    "mp6spec": [
+      80,
+      700
+    ],
+    "propvals": [
+      80,
+      4
+    ],
+    "m5nbs": [
+      3,
+      700
+    ],
+    "mp5nbs": [
+      4,
+      700
+    ],
+    "mp6nbs": [
+      4,
+      700
+    ]
+  },
+  "target_names": [
+    "Moisture",
+    "Oil",
+    "Protein",
+    "Starch"
+  ],
+  "reference_units_and_basis": "SOURCE_NATIVE_REFERENCE_VALUE;DRY_WET_BASIS_UNKNOWN",
+  "prior_physical_alignment": {
+    "status": "BLOCKED_ENTITY_ALIGNMENT",
+    "reason": "MISSING_OR_NONUNIQUE_NATIVE_SAMPLE_LABELS",
+    "object": "m5spec",
+    "row_order_assumption_used": false,
+    "include_indices_are_entity_ids": false
+  },
+  "prior_standards_status": {
+    "status": "BLOCKED_NBS_PAIRING_FOR_NBS_DEPENDENT_METHODS_ONLY",
+    "row_counts": {
+      "m5nbs": 3,
+      "mp5nbs": 4,
+      "mp6nbs": 4
+    },
+    "certified_ids_available": false,
+    "paired_NBS_transfer_eligible": false,
+    "do_not_truncate_to_equal_counts": true
+  },
+  "latest_server_entity_mapping": "USER_REPORT;DETAILED_MAPPING_NOT_SUPPLIED_OR_VERIFIED_IN_THIS_CODEX_TURN",
+  "this_turn_real_corn_reads": 0,
+  "this_turn_fits": 0,
+  "this_turn_llm": 0,
+  "this_turn_holdout_reads": 0
+}

@@ -1,0 +1,18 @@
+﻿Block,Dataset_key,Dataset,Target,Task,Data_file,Data_sha256,N_total,Split_file
+A,corn_m5_moisture,Corn M5,Moisture,regression,C:\Yang\光谱\SpecAgent\data\external\raw\corn\corn.mat,e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5,,
+A,corn_mp5_protein,Corn MP5,Protein,regression,C:\Yang\光谱\SpecAgent\data\external\raw\corn\corn.mat,e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5,,
+A,corn_mp6_protein,Corn MP6,Protein,regression,C:\Yang\光谱\SpecAgent\data\external\raw\corn\corn.mat,e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5,,
+A,tecator_fat,Tecator,Fat,regression,C:\Yang\光谱\specagent_v3_inputs\tecator_fat.npz,a2fd1478e5858c03eabb524a12e8d0097d1816a1572038c27bb8cfc8acbb4fdf,,C:\Yang\光谱\SPECAGENT_FULL_V2\TECATOR_15FOLD_OUTER_MEMBERS.json
+A,tecator_water,Tecator,Water,regression,C:\Yang\光谱\specagent_v3_inputs\tecator_water.npz,c19d0b57f8d49e5b8587607cccf614e9f69a21826cceeba822ccf171a0d59963,,C:\Yang\光谱\SPECAGENT_FULL_V2\TECATOR_15FOLD_OUTER_MEMBERS.json
+A,tecator_protein,Tecator,Protein,regression,C:\Yang\光谱\specagent_v3_inputs\tecator_protein.npz,5843fcb7036acec67388814cb53303888db77e8326dc78682b8bf7f264f8a72d,,C:\Yang\光谱\SPECAGENT_FULL_V2\TECATOR_15FOLD_OUTER_MEMBERS.json
+A,coffee_barley,Coffee-Barley Mixture,Barley content,regression,C:\Yang\光谱\ZEROFIT_DATA_V1\05_COFFEE_BARLEY\coffee_barley_nir.csv,b267dae0f665ed89f4f9a4b8ee94bbc7e16efd9506172076aad7aa707d76ab6b,,
+A,shootout_assay,NIR Shootout 2002,Assay,regression,C:\Yang\光谱\SPECAGENT_V24_CODEX_READY_FINAL\01_RAW_DATA\Shootout\raw\nir_shootout_2002.mat,129a32ec9e194e568cbd96a200c88aabeb347156081b5dfbb0120372fdd6c22a,,
+A,cordoba_wheat_moisture,Córdoba Wheat,Moisture,regression,C:\Yang\光谱\SPECAGENT_V24_CODEX_READY_R2\01_RAW_DATA\Cordoba\raw_cereal_classification\Wheat_sensAIfood_UnivCordoba_v2.csv,5f6de8a090e8217a866d238ef9892a9f3601d78a47fbd1dcbf3be881fbe6529c,,C:\Yang\光谱\SPECAGENT_CORDOBA_REG_V11\formal_Moisture\FOLDS.json
+A,cordoba_wheat_protein,Córdoba Wheat,Protein,regression,C:\Yang\光谱\SPECAGENT_V24_CODEX_READY_R2\01_RAW_DATA\Cordoba\raw_cereal_classification\Wheat_sensAIfood_UnivCordoba_v2.csv,5f6de8a090e8217a866d238ef9892a9f3601d78a47fbd1dcbf3be881fbe6529c,,C:\Yang\光谱\SPECAGENT_CORDOBA_REG_V11\formal_Protein\FOLDS.json
+A,gasoline_octane,Gasoline,Octane,regression,C:\Yang\光谱\specagent_v3_inputs\gasoline_octane.npz,b82a30f9ebafc917cf5b443365db0014662deb8c9971e5d7f650572fe70e3970,,C:\Yang\光谱\SPECAGENT_GASOLINE_FIVE_ARM_FINAL\SPLITS\OUTER_SPLIT_FROZEN.json
+B,olives_cultivar,Olives,Cultivar,classification,C:\Yang\光谱\ZEROFIT_DATA_V1\06_OLIVES\OLIVES_NIR.csv,ece69e8619d71b46e10c1dc9c337503fb9c036b5c8a96cafc8de8f0805d83cab,,
+B,cordoba_grain,Córdoba Grain,Cereal type,classification,C:\Yang\光谱\SPECAGENT_V24_CODEX_READY_R2\01_RAW_DATA\Cordoba\raw_cereal_classification\Wheat_sensAIfood_UnivCordoba_v2.csv,5f6de8a090e8217a866d238ef9892a9f3601d78a47fbd1dcbf3be881fbe6529c,,C:\Yang\光谱\SPECAGENT_CORDOBA_1998\classification_1998_sensitivity\FOLDS.json
+C,assets,,,,,,,
+C,report,,,,,,,
+D,assets,,,,,,,
+D,report,,,,,,,

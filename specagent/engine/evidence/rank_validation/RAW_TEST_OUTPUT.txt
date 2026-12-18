@@ -1,0 +1,15 @@
+test_01_rank_cap_uses_protocol_not_x_y_or_hardcoded_one (__main__.Tests) ... ok
+test_02_all_inner_predictions_identical_to_original_rank_one (__main__.Tests) ... ok
+test_03_final_available_rank_two_is_truncated_to_validated_one (__main__.Tests) ... ok
+test_04_production_inner_budget_and_refit_validation (__main__.Tests) ... ok
+test_05_validation_rows_and_targets_cannot_fit_projection (__main__.Tests) ... ok
+test_06_degenerate_rank_fails_before_estimator (__main__.Tests) ... ok
+test_07_legacy_inner_evidence_cannot_be_silently_relabelled (__main__.Tests) ... ok
+test_08_protocol_group_leakage_and_missing_ids_rejected (__main__.Tests) ... ok
+test_09_historical_train_summary_is_not_a_new_model_result (__main__.Tests) ... ok
+test_10_wrong_scope_prevents_real_validation_before_loader (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.560s
+
+OK

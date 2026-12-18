@@ -1,0 +1,266 @@
+{
+  "schema": "P03_RESEARCH_PREVIEW_MODELS_V1",
+  "formal_registration": false,
+  "records": [
+    {
+      "model_sha256": "AAF5A70F44BAB35772B9331697CD5D3EAB1349EF85DB105D23636ADC1B5D48B7",
+      "preprocessing_sha256": "UNKNOWN",
+      "preprocessing": "MODEL_EMBEDDED",
+      "preprocessing_candidate": {
+        "model": "PLSR",
+        "preprocessing": "SNV",
+        "sg": null,
+        "feature": {
+          "kind": "NONE"
+        },
+        "params": {
+          "n_components": 14
+        },
+        "candidate_id": "352D0CCBDDFBF22100A4CABC8F720500965F08F68C35345056178E21DED732CD"
+      },
+      "source_dataset": "CARGILL_CORN_M5",
+      "instrument": "M5",
+      "spectral_axis": {
+        "start_nm": 1100,
+        "end_nm": 2498,
+        "step_nm": 2,
+        "channels": 700
+      },
+      "representation": "UNKNOWN",
+      "target": "moisture",
+      "unit": "UNKNOWN",
+      "dry_wet_basis": "UNKNOWN",
+      "training_sample_count": 64,
+      "training_sample_hash": "4BC928AAABAF7F4A04B9419D2E65838F7A6503224505310EC66E99B0D2F09E34",
+      "training_sample_hash_scope": "ORDERED_IDS_DIGEST",
+      "validation_scope": "INNER_OOF",
+      "oof_metrics": "UNKNOWN",
+      "independent_validation": false,
+      "deployment_status": "TRAINING_REPLAY_ONLY",
+      "source_evidence": "SPECAGENT_CORN_FOUR_TARGET_V2_ACCEPTANCE.zip / SPECAGENT_MODEL_ASSET_HANDOFF.zip"
+    },
+    {
+      "model_sha256": "768F07E06CF1A1CD5C168833DAFB11E7DBEC1AF47B62C86FC18A9191DFB8653E",
+      "preprocessing_sha256": "UNKNOWN",
+      "preprocessing": "MODEL_EMBEDDED",
+      "preprocessing_candidate": {
+        "model": "PLSR",
+        "preprocessing": "SNV",
+        "sg": null,
+        "feature": {
+          "kind": "NONE"
+        },
+        "params": {
+          "n_components": 14
+        },
+        "candidate_id": "352D0CCBDDFBF22100A4CABC8F720500965F08F68C35345056178E21DED732CD"
+      },
+      "source_dataset": "CARGILL_CORN_M5",
+      "instrument": "M5",
+      "spectral_axis": {
+        "start_nm": 1100,
+        "end_nm": 2498,
+        "step_nm": 2,
+        "channels": 700
+      },
+      "representation": "UNKNOWN",
+      "target": "oil",
+      "unit": "UNKNOWN",
+      "dry_wet_basis": "UNKNOWN",
+      "training_sample_count": 64,
+      "training_sample_hash": "4BC928AAABAF7F4A04B9419D2E65838F7A6503224505310EC66E99B0D2F09E34",
+      "training_sample_hash_scope": "ORDERED_IDS_DIGEST",
+      "validation_scope": "INNER_OOF",
+      "oof_metrics": "UNKNOWN",
+      "independent_validation": false,
+      "deployment_status": "TRAINING_REPLAY_ONLY",
+      "source_evidence": "SPECAGENT_CORN_FOUR_TARGET_V2_ACCEPTANCE.zip / SPECAGENT_MODEL_ASSET_HANDOFF.zip"
+    },
+    {
+      "model_sha256": "0192A10F3BF5DDBF3C9776ACE13AE50E993EF5CD152FCA5783E0058FD54D8335",
+      "preprocessing_sha256": "UNKNOWN",
+      "preprocessing": "MODEL_EMBEDDED",
+      "preprocessing_candidate": {
+        "model": "PLSR",
+        "preprocessing": "SNV",
+        "sg": null,
+        "feature": {
+          "kind": "NONE"
+        },
+        "params": {
+          "n_components": 19
+        },
+        "candidate_id": "C9204417CE2CF5FC4255DAF7FE042423720CD7E3C21C5057652A263C960EEE1A"
+      },
+      "source_dataset": "CARGILL_CORN_M5",
+      "instrument": "M5",
+      "spectral_axis": {
+        "start_nm": 1100,
+        "end_nm": 2498,
+        "step_nm": 2,
+        "channels": 700
+      },
+      "representation": "UNKNOWN",
+      "target": "protein",
+      "unit": "UNKNOWN",
+      "dry_wet_basis": "UNKNOWN",
+      "training_sample_count": 64,
+      "training_sample_hash": "4BC928AAABAF7F4A04B9419D2E65838F7A6503224505310EC66E99B0D2F09E34",
+      "training_sample_hash_scope": "ORDERED_IDS_DIGEST",
+      "validation_scope": "DEVELOPMENT_OUTER",
+      "oof_metrics": "UNKNOWN",
+      "independent_validation": false,
+      "deployment_status": "TRAINING_REPLAY_ONLY",
+      "source_evidence": "SPECAGENT_CORN_FOUR_TARGET_V2_ACCEPTANCE.zip / SPECAGENT_MODEL_ASSET_HANDOFF.zip"
+    },
+    {
+      "model_sha256": "5B4A594654AC1AF941E953C12847F4BCD27602C6392A45014FAE4E1307B87F72",
+      "preprocessing_sha256": "UNKNOWN",
+      "preprocessing": "MODEL_EMBEDDED",
+      "preprocessing_candidate": {
+        "model": "PLSR",
+        "preprocessing": "SNV",
+        "sg": null,
+        "feature": {
+          "kind": "NONE"
+        },
+        "params": {
+          "n_components": 14
+        },
+        "candidate_id": "352D0CCBDDFBF22100A4CABC8F720500965F08F68C35345056178E21DED732CD"
+      },
+      "source_dataset": "CARGILL_CORN_M5",
+      "instrument": "M5",
+      "spectral_axis": {
+        "start_nm": 1100,
+        "end_nm": 2498,
+        "step_nm": 2,
+        "channels": 700
+      },
+      "representation": "UNKNOWN",
+      "target": "starch",
+      "unit": "UNKNOWN",
+      "dry_wet_basis": "UNKNOWN",
+      "training_sample_count": 64,
+      "training_sample_hash": "4BC928AAABAF7F4A04B9419D2E65838F7A6503224505310EC66E99B0D2F09E34",
+      "training_sample_hash_scope": "ORDERED_IDS_DIGEST",
+      "validation_scope": "INNER_OOF",
+      "oof_metrics": "UNKNOWN",
+      "independent_validation": false,
+      "deployment_status": "TRAINING_REPLAY_ONLY",
+      "source_evidence": "SPECAGENT_CORN_FOUR_TARGET_V2_ACCEPTANCE.zip / SPECAGENT_MODEL_ASSET_HANDOFF.zip"
+    },
+    {
+      "model_sha256": "2E0777A6E3A89F58BA7F3A2EAFEB535862229541DD40884A53BDDD96BB6E8F07",
+      "preprocessing_sha256": "7BDC7C735282F4F38E3A46AD7A4D41C52FEBC080EC50F469AF12F71ADDF46DBD",
+      "source_dataset": "CORDOBA_141",
+      "instrument": "FOSS_NIRSystem5000",
+      "spectral_axis": {
+        "start_nm": 1100,
+        "end_nm": 2498,
+        "step_nm": 2,
+        "channels": 700
+      },
+      "representation": "PROBABLE_ABSORBANCE_LIKE_AS_STORED_NOT_VERIFIED",
+      "target": "Moisture",
+      "unit": "PERCENT",
+      "dry_wet_basis": "WET_AS_IS",
+      "training_sample_count": 98,
+      "training_sample_hash": "67912476ABB61D3719A784A422702962587DE7AD7E4A4AE7A5B10906254160CC",
+      "validation_scope": "DEVELOPMENT_OOF",
+      "oof_metrics": {
+        "n": 98,
+        "RMSE": 0.5774178499583973,
+        "MAE": 0.42436572833803704,
+        "R2": 0.42869123697701417,
+        "Bias": 0.07287209632120177
+      },
+      "independent_validation": false,
+      "deployment_status": "REVIEWED_RESEARCH_PREVIEW",
+      "configuration": {
+        "preprocessing": "SG0_SNV",
+        "model": "SVR_RBF",
+        "params": {
+          "C": 1.0,
+          "gamma": "scale",
+          "epsilon": 0.05
+        }
+      },
+      "source_evidence": "SPECAGENT_MAIZE_V4_RESULT.zip:run_001/BASELINE_COMPARISON.json",
+      "model_path": "task_input/references/P03_CORDOBA_REFIT_V1/Moisture_baseline_final.joblib",
+      "preprocessing_path": "task_input/references/P03_CORDOBA_REFIT_V1/Moisture_preprocessing.joblib",
+      "training_spectra_path": "task_input/references/P03_CORDOBA_REFIT_V1/Moisture_training_spectra.npy",
+      "training_spectra_sha256": "50FC09756A98C8E1DD8FA60F47C0D1D068C0297DD17AE7D4E6909BE80E7F6986",
+      "refit_result_path": "task_input/references/P03_CORDOBA_REFIT_V1/P03_REFIT_RESULT.json",
+      "refit_result_sha256": "2FEA22293F873AA6CE3367E55B2DEDF68AA1F31C46F604F0AD4B0C64FC631538",
+      "source_v4_sha256": "7F6213AD9623B03463C766C48E00932953D05EBA944406F090D2B5D4F2E7A63E",
+      "reviewer": "ChatGPT_P03_1_review_2026-11-02",
+      "input_representation_status": "AS_STORED_EXPORT_UNVERIFIED",
+      "training_instrument_metadata": {
+        "scans": 32,
+        "geometry": "REFLECTANCE",
+        "reference_material": "SPECTRALON",
+        "metadata_sha256": "c52c5d85e5130d48b38ee0be79a5adb40e229b68cdee6f0d87f3b31bf63a1533",
+        "doi": "10.5281/zenodo.16759587",
+        "numeric_export": "AS_STORED_UNVERIFIED",
+        "community_specification": "REFLECTANCE_ORIGINAL_DECLARED",
+        "physical_representation_verified": false
+      }
+    },
+    {
+      "model_sha256": "8A5B14BFB178D28193FD2579FD7E5898AB2723317E810ABE787025C1CA0CA599",
+      "preprocessing_sha256": "7B8205B94F9B90D1720E587E96356681907A623A4A11E548AA1D9F6572A28DAF",
+      "source_dataset": "CORDOBA_141",
+      "instrument": "FOSS_NIRSystem5000",
+      "spectral_axis": {
+        "start_nm": 1100,
+        "end_nm": 2498,
+        "step_nm": 2,
+        "channels": 700
+      },
+      "representation": "PROBABLE_ABSORBANCE_LIKE_AS_STORED_NOT_VERIFIED",
+      "target": "Protein_RAW",
+      "unit": "PERCENT",
+      "dry_wet_basis": "UNKNOWN",
+      "training_sample_count": 98,
+      "training_sample_hash": "6D6A0CAC70CFAD402AA014AACFE21E2A4DAD62E4B452DB31F39395369A759B03",
+      "validation_scope": "DEVELOPMENT_OOF",
+      "oof_metrics": {
+        "n": 98,
+        "RMSE": 0.2742810505142657,
+        "MAE": 0.21816050742559057,
+        "R2": 0.34389606351635715,
+        "Bias": 0.0037596428196240744
+      },
+      "independent_validation": false,
+      "deployment_status": "REVIEWED_RESEARCH_PREVIEW",
+      "configuration": {
+        "preprocessing": "SG0",
+        "model": "PLSR",
+        "params": {
+          "n_components": 10
+        }
+      },
+      "source_evidence": "SPECAGENT_MAIZE_V4_RESULT.zip:run_001/BASELINE_COMPARISON.json",
+      "model_path": "task_input/references/P03_CORDOBA_REFIT_V1/Protein_RAW_baseline_final.joblib",
+      "preprocessing_path": "task_input/references/P03_CORDOBA_REFIT_V1/Protein_RAW_preprocessing.joblib",
+      "training_spectra_path": "task_input/references/P03_CORDOBA_REFIT_V1/Protein_RAW_training_spectra.npy",
+      "training_spectra_sha256": "ABB0C46C1088C492AB9C2F3EB0826D4D8597831AADD81B941B48EAC0220DE727",
+      "refit_result_path": "task_input/references/P03_CORDOBA_REFIT_V1/P03_REFIT_RESULT.json",
+      "refit_result_sha256": "2FEA22293F873AA6CE3367E55B2DEDF68AA1F31C46F604F0AD4B0C64FC631538",
+      "source_v4_sha256": "7F6213AD9623B03463C766C48E00932953D05EBA944406F090D2B5D4F2E7A63E",
+      "reviewer": "ChatGPT_P03_1_review_2026-11-02",
+      "input_representation_status": "AS_STORED_EXPORT_UNVERIFIED",
+      "training_instrument_metadata": {
+        "scans": 32,
+        "geometry": "REFLECTANCE",
+        "reference_material": "SPECTRALON",
+        "metadata_sha256": "c52c5d85e5130d48b38ee0be79a5adb40e229b68cdee6f0d87f3b31bf63a1533",
+        "doi": "10.5281/zenodo.16759587",
+        "numeric_export": "AS_STORED_UNVERIFIED",
+        "community_specification": "REFLECTANCE_ORIGINAL_DECLARED",
+        "physical_representation_verified": false
+      }
+    }
+  ]
+}

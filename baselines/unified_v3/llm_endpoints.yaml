@@ -1,0 +1,68 @@
+# LLM endpoints for the 5 Direct-LLM baselines (OpenAI-compatible Chat Completions).
+#
+# NEVER write real API keys into this file if it is committed or packed. Preferred: export the
+# variable named in `api_key_env` (or LLM_<SLOT>_API_KEY) before running, or put KEY=VALUE lines
+# into `llm_keys.env` next to this file (sourced by run_on_server.sh / .ps1, never packed).
+#
+# Per-slot environment overrides (highest priority), SLOT in upper case:
+#   LLM_DEEPSEEK_FLASH_BASE_URL / LLM_DEEPSEEK_FLASH_API_KEY / LLM_DEEPSEEK_FLASH_MODEL_ID / LLM_DEEPSEEK_FLASH_PROXY
+#   LLM_HY4_FLASH_*  LLM_MIMO_V2_6_FLASH_*  LLM_KIMI_K2_6_*  LLM_STEP_5_PREVIEW_*
+# Global fallbacks: LLM_BASE_URL, LLM_API_KEY.
+#
+# Anti-pitfall: max_tokens must stay >= 512 (default 1024). Reasoning models spend the budget on
+# `reasoning_content`; with 128 tokens they return an EMPTY `content`. When a response is cut
+# (finish_reason=length) with empty content the client automatically doubles max_tokens up to
+# max_tokens_cap and records the escalation in llm_quality.csv.
+
+defaults:
+  temperature: 0          # set `temperature: null` for a slot whose API rejects the field
+  max_tokens: 1024
+  max_tokens_cap: 16384
+  timeout: 180            # seconds per HTTP request
+  concurrency: 24         # parallel requests per slot (all 5 slots run at the same time)
+  http_retries: 6         # 408/409/425/429/5xx/transport -> exponential back-off with jitter (+Retry-After)
+  parse_retries: 2        # extra requests when the answer is not strict JSON
+  backoff_base: 2.0
+  backoff_max: 90
+  min_interval: 0.0       # optional minimum seconds between requests of one slot (rate limiting)
+  proxy: env              # env | none | http://host:port
+
+slots:
+  DeepSeek_Flash:
+    base_url: https://tokenhub.tencentmaas.com/v1
+    model_id: deepseek/deepseek-flash
+    api_key_env: TOKENHUB_DEEPSEEK_API_KEY
+    extra_body:
+      thinking:
+        type: disabled
+
+  Hy4_Flash:
+    base_url: https://tokenhub.tencentmaas.com/v1
+    model_id: hy4-flash
+    api_key_env: TOKENHUB_HY4_API_KEY
+    extra_body:
+      thinking:
+        type: disabled
+
+  MiMo_V2_6_Flash:
+    base_url: https://tokenhub.tencentmaas.com/v1
+    model_id: mimo-v2.6-flash
+    api_key_env: TOKENHUB_MIMO_API_KEY
+    extra_body: {}
+
+  Kimi_K2_6:
+    base_url: https://tokenhub.tencentmaas.com/v1
+    model_id: kimi-k2.6
+    api_key_env: TOKENHUB_KIMI_API_KEY
+    temperature: null
+    max_tokens: 8192
+    concurrency: 64
+    extra_body: {}
+    notes: "thinking model; smoke_test auto-probes thinking-off / reasoning_effort params"
+
+  Step_5_Preview:
+    base_url: https://tokenhub.tencentmaas.com/v1
+    model_id: step-5-preview
+    api_key_env: TOKENHUB_STEP5_API_KEY
+    concurrency: 48
+    extra_body: {}

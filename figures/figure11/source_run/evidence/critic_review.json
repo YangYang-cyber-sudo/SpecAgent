@@ -1,0 +1,14 @@
+{
+ "schema": "FIGURE7_CRITIC_REVIEW_EXPORT_V1",
+ "source": "m5_candidate.review() inside the preview sub-run",
+ "role": "MODEL_CANDIDATE_CRITIC_RESEARCH_REVIEW",
+ "is_independent_critic_agent": false,
+ "sub_run_id": "m5_0ae4d25fedaf4f118b2030173bfadeae",
+ "critic": {
+  "accepted": true,
+  "issues": [],
+  "status": "RESEARCH_REVIEW_ONLY",
+  "limitations": "M5 source and representation may be user-declared and unverified. OOD is heuristic; no calibrated uncertainty or formal validation."
+ },
+ "edited_by_hand": false
+}

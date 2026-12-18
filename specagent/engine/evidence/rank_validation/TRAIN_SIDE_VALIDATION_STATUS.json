@@ -1,0 +1,64 @@
+{
+  "schema": "INV_RANK_TRAIN_SIDE_STATUS_V1",
+  "existing_historical_candidate": {
+    "model": "INV_PLSR",
+    "preprocessing": "MSC_CENTERED_V1",
+    "sg": null,
+    "feature": {
+      "kind": "NONE"
+    },
+    "params": {
+      "n_components": 12,
+      "domain_shrinkage": 0.5811216611415148
+    },
+    "candidate_id": "846939AD5EA47084FDEC5AFA186195570EFBBAFCF2CFE3C1BB1A50EF6BCCF10D"
+  },
+  "historical_inner_metrics": {
+    "n": 7655,
+    "RMSE": 2.2492399455802734,
+    "MAE": 1.5843859134255993,
+    "R2": 0.9805098414906399,
+    "BIAS": -0.015452093451119572
+  },
+  "historical_per_recipe": {
+    "R562": {
+      "n": 3032,
+      "RMSE": 2.270246035389611,
+      "MAE": 1.657878384546984,
+      "R2": 0.9811846011408153,
+      "BIAS": 0.02767624995570602
+    },
+    "R568": {
+      "n": 733,
+      "RMSE": 2.143624920435321,
+      "MAE": 1.6707934396678885,
+      "R2": 0.9818762464033022,
+      "BIAS": 0.12183293783223126
+    },
+    "R861": {
+      "n": 3890,
+      "RMSE": 2.2522226406066874,
+      "MAE": 1.5108214174935588,
+      "R2": 0.9796610051466603,
+      "BIAS": -0.07493668603214561
+    }
+  },
+  "historical_inner_ranks": [
+    1,
+    1,
+    1
+  ],
+  "historical_full_refit_rank": 2,
+  "corrected_real_inner": "NOT_RUN",
+  "corrected_real_recipe_stability": "NOT_RUN",
+  "new_real_model_selection": "NOT_RUN",
+  "new_outer": "NOT_RUN",
+  "blocker": "Exact f0 train-only NPZ and native original OOF/config are on server, unavailable locally; no new real metrics fabricated.",
+  "mathematical_expectation": "When each original inner numerical rank is one, identical rank-one truncation leaves original inner arithmetic unchanged; verify with one fixed candidate, three server fits.",
+  "actual_local_artificial_estimator_invocations": 17,
+  "actual_local_real_spectral_fits": 0,
+  "actual_LLM_calls": 0,
+  "raw_outer_or_holdout_label_reads": 0,
+  "source_zip_sha256": "CEA90FF990869617A71F066EF4C05512CD5C445AEA4FCA5C9161DAE58730BEC5",
+  "scientific_limit": "Deployment structure consistency only; no guaranteed prediction or independent-generalization gain."
+}
